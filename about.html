@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="What is Chhurpi? A complete introduction to the ancient hard cheese of the Himalayas — its definition, classification, characteristics, and significance as a food heritage subject.">
+<meta name="keywords" content="What is Chhurpi, Himalayan cheese definition, Churpi overview, yak cheese explained, traditional Himalayan dairy">
+<meta name="author" content="Chhurpi.org">
+<title>What is Chhurpi? — Chhurpi.org</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   CHHURPI.ORG — ABOUT.HTML
+   Consistent design system with index.html
+   ============================================================ */
+
+:root {
+  --ink:        #1C1410;
+  --deep:       #2E1B0E;
+  --earth:      #5C3D1E;
+  --sienna:     #8B5E2A;
+  --amber:      #C4892A;
+  --gold:       #D4A853;
+  --warm:       #E8C882;
+  --parchment:  #F5EDD8;
+  --cream:      #FAF6ED;
+  --white:      #FEFCF8;
+  --muted:      #9A8570;
+  --border:     #DDD0B8;
+  --border-lt:  #EDE4D0;
+  --nav-h:      70px;
+  --serif-display: 'Cormorant Garamond', 'Times New Roman', serif;
+  --serif-body:    'Crimson Pro', Georgia, serif;
+  --mono:          'Space Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--serif-body);
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.75;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--parchment); }
+::-webkit-scrollbar-thumb { background: var(--sienna); border-radius: 3px; }
+::selection { background: var(--amber); color: var(--white); }
+
+/* ===== ANNOUNCE BAR ===== */
+.announce-bar {
+  background: var(--deep);
+  color: var(--warm);
+  text-align: center;
+  padding: 8px 1rem;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.announce-bar a { color: var(--gold); text-decoration: none; border-bottom: 1px solid var(--gold); }
+
+/* ===== NAV ===== */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  padding: 0 3rem;
+  gap: 2rem;
+}
+.nav-logo {
+  text-decoration: none;
+  flex-shrink: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+.nav-logo-main { font-family: var(--serif-display); font-size: 28px; font-weight: 700; color: var(--deep); letter-spacing: -0.5px; line-height: 1; }
+.nav-logo-dot  { color: var(--amber); font-size: 32px; line-height: 1; }
+.nav-logo-org  { font-family: var(--mono); font-size: 10px; color: var(--muted); letter-spacing: 2px; text-transform: uppercase; margin-left: 1px; }
+
+.nav-links { display: flex; list-style: none; gap: 0; flex: 1; justify-content: center; }
+.nav-links li a {
+  font-family: var(--serif-body);
+  font-size: 15px;
+  color: var(--earth);
+  text-decoration: none;
+  padding: 0 16px;
+  height: var(--nav-h);
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.nav-links li a:hover, .nav-links li a.active { color: var(--deep); border-bottom-color: var(--amber); }
+
+.has-dropdown { position: relative; }
+.has-dropdown > a::after { content: ' ▾'; font-size: 10px; color: var(--muted); }
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--amber);
+  min-width: 210px;
+  box-shadow: 0 8px 24px rgba(30,16,8,0.1);
+  z-index: 300;
+}
+.has-dropdown:hover .dropdown { display: block; }
+.dropdown a {
+  display: block;
+  padding: 10px 18px;
+  font-size: 14px;
+  color: var(--earth);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-lt);
+  transition: background 0.15s;
+  height: auto !important;
+  border-bottom-color: var(--border-lt) !important;
+}
+.dropdown a:hover { background: var(--parchment); color: var(--deep); }
+.dropdown a:last-child { border-bottom: none; }
+.dropdown a.active-page { background: var(--parchment); color: var(--deep); font-weight: 600; }
+
+.nav-search {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--parchment); border: 1px solid var(--border); border-radius: 4px;
+  padding: 8px 14px; font-family: var(--serif-body); font-size: 14px;
+  color: var(--muted); cursor: text; white-space: nowrap; flex-shrink: 0;
+}
+.nav-search svg { width: 14px; height: 14px; opacity: 0.5; }
+
+/* ===== BREADCRUMB ===== */
+.breadcrumb {
+  background: var(--white);
+  border-bottom: 1px solid var(--border-lt);
+  padding: 12px 3rem;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.breadcrumb a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+.breadcrumb a:hover { color: var(--amber); }
+.breadcrumb .sep { color: var(--border); }
+.breadcrumb .current { color: var(--sienna); }
+
+/* ===== PAGE HERO ===== */
+.page-hero {
+  background: var(--deep);
+  position: relative;
+  overflow: hidden;
+  padding: 5rem 3rem 4rem;
+}
+.page-hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 80% at 85% 50%, rgba(92,61,30,0.5) 0%, transparent 65%),
+    radial-gradient(ellipse 30% 60% at 10% 80%, rgba(139,94,42,0.2) 0%, transparent 60%),
+    linear-gradient(150deg, #1C1410 0%, #2E1B0E 50%, #3D2010 100%);
+}
+.page-hero-pattern {
+  position: absolute; inset: 0; opacity: 0.035;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 40px, rgba(212,168,83,1) 40px, rgba(212,168,83,1) 41px),
+    repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(212,168,83,1) 40px, rgba(212,168,83,1) 41px);
+}
+.page-hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 4rem;
+  align-items: start;
+}
+.ph-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.ph-label::before { content:''; display:block; width:30px; height:1px; background:var(--amber); }
+.ph-num {
+  font-family: var(--mono);
+  font-size: 80px;
+  font-weight: 700;
+  color: rgba(212,168,83,0.1);
+  line-height: 1;
+  position: absolute;
+  top: -10px;
+  right: 0;
+  letter-spacing: -4px;
+}
+.ph-title {
+  font-family: var(--serif-display);
+  font-size: clamp(48px, 6vw, 80px);
+  font-weight: 700;
+  color: var(--parchment);
+  line-height: 0.95;
+  letter-spacing: -2px;
+  margin-bottom: 0.75rem;
+}
+.ph-title em { font-style: italic; color: var(--gold); display: block; }
+.ph-subtitle {
+  font-family: var(--serif-display);
+  font-size: 20px;
+  font-style: italic;
+  font-weight: 300;
+  color: rgba(245,237,216,0.55);
+  margin-bottom: 1.5rem;
+}
+.ph-intro {
+  font-size: 17px;
+  color: rgba(245,237,216,0.72);
+  line-height: 1.8;
+  max-width: 580px;
+  margin-bottom: 2rem;
+}
+.ph-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+.ph-tag {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--warm);
+  background: rgba(245,237,216,0.07);
+  border: 1px solid rgba(245,237,216,0.15);
+  border-radius: 2px;
+  padding: 5px 12px;
+}
+
+/* Infobox */
+.infobox {
+  background: rgba(245,237,216,0.05);
+  border: 1px solid rgba(245,237,216,0.12);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.ib-header {
+  background: rgba(196,137,42,0.18);
+  border-bottom: 1px solid rgba(245,237,216,0.1);
+  padding: 14px 18px;
+  text-align: center;
+  font-family: var(--serif-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--warm);
+  font-style: italic;
+}
+
+/* Cheese illustration */
+.cheese-art {
+  width: 100%;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(30,20,16,0.4);
+  border-bottom: 1px solid rgba(245,237,216,0.08);
+  position: relative;
+  overflow: hidden;
+}
+.cheese-art .ca-glow {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(196,137,42,0.2) 0%, transparent 70%);
+}
+.cheese-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  position: relative;
+  z-index: 2;
+}
+.cs-block {
+  border-radius: 4px;
+  border: 1px solid rgba(245,237,216,0.18);
+}
+.cs-b1 { width: 100px; height: 22px; background: rgba(196,137,42,0.35); }
+.cs-b2 { width: 84px;  height: 18px; background: rgba(196,137,42,0.25); }
+.cs-b3 { width: 70px;  height: 15px; background: rgba(196,137,42,0.18); }
+.cs-label {
+  font-family: var(--mono);
+  font-size: 9px;
+  color: rgba(245,237,216,0.4);
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+.ib-table { width: 100%; }
+.ib-table tr td {
+  padding: 7px 16px;
+  font-size: 13px;
+  border-bottom: 1px solid rgba(245,237,216,0.06);
+  vertical-align: top;
+  line-height: 1.5;
+}
+.ib-table tr:last-child td { border-bottom: none; }
+.ib-table td:first-child {
+  color: rgba(245,237,216,0.4);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  width: 100px;
+  padding-top: 9px;
+}
+.ib-table td:last-child { color: var(--warm); }
+
+/* ===== TWO-COLUMN LAYOUT ===== */
+.article-wrapper {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 4rem 3rem;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 4rem;
+  align-items: start;
+}
+
+/* ===== ARTICLE BODY ===== */
+.article-body {}
+
+.section-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.section-label::before { content:''; display:block; width:24px; height:1px; background:var(--amber); }
+
+h2.art-h2 {
+  font-family: var(--serif-display);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--deep);
+  line-height: 1.05;
+  letter-spacing: -0.5px;
+  margin-bottom: 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border-lt);
+}
+h2.art-h2:first-of-type { border-top: none; padding-top: 0; }
+
+h3.art-h3 {
+  font-family: var(--serif-display);
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--deep);
+  font-style: italic;
+  margin: 2rem 0 0.75rem;
+}
+
+.art-section { margin-bottom: 3.5rem; }
+
+p.art-p {
+  font-size: 17.5px;
+  color: var(--ink);
+  line-height: 1.82;
+  margin-bottom: 1.2rem;
+}
+
+p.art-p a {
+  color: var(--sienna);
+  text-decoration: underline;
+  text-decoration-color: rgba(139,94,42,0.35);
+  text-underline-offset: 2px;
+  transition: text-decoration-color 0.15s;
+}
+p.art-p a:hover { text-decoration-color: var(--sienna); }
+
+/* Pull quote */
+.pull-quote {
+  border-left: 3px solid var(--amber);
+  margin: 2.5rem 0;
+  padding: 1.25rem 1.75rem;
+  background: var(--parchment);
+  border-radius: 0 4px 4px 0;
+}
+.pull-quote p {
+  font-family: var(--serif-display);
+  font-size: 22px;
+  font-style: italic;
+  color: var(--deep);
+  line-height: 1.4;
+  margin-bottom: 0.6rem;
+}
+.pull-quote cite {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  color: var(--muted);
+  letter-spacing: 0.5px;
+}
+
+/* Highlight box */
+.highlight-box {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--amber);
+  border-radius: 0 0 4px 4px;
+  padding: 1.5rem 1.75rem;
+  margin: 2rem 0;
+}
+.hb-label {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 0.75rem;
+}
+.hb-body {
+  font-size: 15.5px;
+  color: var(--earth);
+  line-height: 1.7;
+}
+.hb-body strong { color: var(--deep); }
+
+/* Comparison table */
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  margin: 1.5rem 0 2rem;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.compare-table thead tr th {
+  background: var(--deep);
+  color: var(--parchment);
+  padding: 12px 18px;
+  text-align: left;
+  font-family: var(--serif-display);
+  font-size: 16px;
+  font-weight: 600;
+}
+.compare-table thead tr th:first-child { width: 180px; }
+.compare-table tbody tr td {
+  padding: 10px 18px;
+  border-bottom: 1px solid var(--border-lt);
+  vertical-align: top;
+  line-height: 1.5;
+}
+.compare-table tbody tr:last-child td { border-bottom: none; }
+.compare-table tbody tr:hover td { background: var(--cream); }
+.compare-table tbody tr td:first-child {
+  font-weight: 600;
+  color: var(--deep);
+  font-family: var(--serif-display);
+  font-size: 16px;
+  background: var(--parchment);
+}
+
+/* Key characteristics grid */
+.char-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 1.5rem 0 2rem;
+}
+.char-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 1.25rem;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+.char-card:hover { border-color: var(--amber); }
+.char-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--border-lt);
+  transition: background 0.2s;
+}
+.char-card:hover::before { background: var(--amber); }
+.cc-icon { font-size: 26px; display: block; margin-bottom: 8px; line-height: 1; }
+.cc-title {
+  font-family: var(--serif-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--deep);
+  margin-bottom: 5px;
+}
+.cc-body { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+/* Taxonomy block */
+.taxonomy {
+  background: var(--ink);
+  border-radius: 4px;
+  padding: 1.75rem 2rem;
+  margin: 2rem 0;
+  font-family: var(--mono);
+}
+.tx-label {
+  font-size: 9px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 1.25rem;
+}
+.tx-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid rgba(245,237,216,0.06);
+  padding-bottom: 10px;
+}
+.tx-row:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.tx-rank { font-size: 10px; color: rgba(245,237,216,0.35); width: 110px; flex-shrink: 0; letter-spacing: 1px; }
+.tx-val  { font-size: 13px; color: var(--warm); }
+.tx-sci  { font-size: 11px; color: rgba(245,237,216,0.4); font-style: italic; margin-left: auto; }
+
+/* Named varieties mini list */
+.variety-list { margin: 1.5rem 0; display: flex; flex-direction: column; gap: 10px; }
+.vl-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 1rem 1.25rem;
+  transition: border-color 0.2s;
+  text-decoration: none;
+}
+.vl-item:hover { border-color: var(--amber); }
+.vl-num {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--amber);
+  flex-shrink: 0;
+  margin-top: 2px;
+  width: 24px;
+}
+.vl-body {}
+.vl-name { font-family: var(--serif-display); font-size: 18px; font-weight: 700; color: var(--deep); margin-bottom: 3px; }
+.vl-local { font-family: var(--mono); font-size: 9.5px; color: var(--amber); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 5px; }
+.vl-desc { font-size: 14px; color: var(--muted); line-height: 1.5; }
+
+/* Significance grid */
+.sig-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 1.5rem 0;
+}
+.sig-card {
+  background: var(--parchment);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 1.25rem;
+  text-align: center;
+}
+.sig-icon { font-size: 30px; display: block; margin-bottom: 10px; }
+.sig-title { font-family: var(--serif-display); font-size: 17px; font-weight: 700; color: var(--deep); margin-bottom: 6px; }
+.sig-body  { font-size: 13px; color: var(--muted); line-height: 1.55; }
+
+/* Note box */
+.note-box {
+  background: var(--parchment);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--sienna);
+  border-radius: 0 4px 4px 0;
+  padding: 14px 18px;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.65;
+  margin: 1.5rem 0;
+}
+.note-box strong { color: var(--sienna); }
+
+/* ===== RIGHT SIDEBAR ===== */
+.article-sidebar { display: flex; flex-direction: column; gap: 24px; }
+
+.sidebar-toc {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+  position: sticky;
+  top: 90px;
+}
+.toc-header {
+  background: var(--parchment);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 18px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--sienna);
+}
+.toc-list { list-style: none; padding: 10px 0; }
+.toc-list li a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 18px;
+  font-size: 13.5px;
+  color: var(--muted);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  transition: all 0.15s;
+  line-height: 1.4;
+}
+.toc-list li a:hover { color: var(--deep); border-left-color: var(--amber); background: var(--parchment); }
+.toc-list li a.active { color: var(--deep); border-left-color: var(--amber); background: var(--parchment); font-weight: 600; }
+.toc-list li a .toc-num { font-family: var(--mono); font-size: 9px; color: var(--border); flex-shrink: 0; }
+
+/* Sidebar quick facts */
+.sidebar-facts {
+  background: var(--deep);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.sf-header {
+  padding: 14px 18px;
+  border-bottom: 1px solid rgba(245,237,216,0.1);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+.sf-row {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 18px;
+  border-bottom: 1px solid rgba(245,237,216,0.07);
+  gap: 2px;
+}
+.sf-row:last-child { border-bottom: none; }
+.sf-key { font-family: var(--mono); font-size: 9px; color: rgba(245,237,216,0.35); letter-spacing: 1px; text-transform: uppercase; }
+.sf-val { font-size: 14px; color: var(--warm); font-family: var(--serif-display); font-size: 16px; }
+
+/* Sidebar related */
+.sidebar-related {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.sr-header {
+  background: var(--parchment);
+  border-bottom: 1px solid var(--border);
+  padding: 12px 18px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--sienna);
+}
+.sr-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 18px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--border-lt);
+  transition: background 0.15s;
+}
+.sr-link:last-child { border-bottom: none; }
+.sr-link:hover { background: var(--parchment); }
+.sr-icon { font-size: 18px; flex-shrink: 0; }
+.sr-text {}
+.sr-title { font-family: var(--serif-display); font-size: 15px; font-weight: 600; color: var(--deep); display: block; line-height: 1.2; }
+.sr-sub   { font-family: var(--mono); font-size: 10px; color: var(--muted); display: block; margin-top: 2px; }
+
+/* Sidebar cite */
+.sidebar-cite {
+  background: var(--parchment);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1.25rem;
+}
+.sc-label { font-family: var(--mono); font-size: 9.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--sienna); margin-bottom: 0.75rem; }
+.sc-text  { font-size: 13px; color: var(--muted); line-height: 1.65; font-style: italic; margin-bottom: 0.75rem; }
+.sc-copy  {
+  display: block;
+  width: 100%;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 8px 12px;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--sienna);
+  cursor: pointer;
+  text-align: center;
+  letter-spacing: 0.5px;
+  transition: background 0.15s;
+}
+.sc-copy:hover { background: var(--parchment); }
+
+/* ===== DARK BAND SECTIONS ===== */
+.dark-section {
+  background: var(--deep);
+  padding: 5rem 3rem;
+}
+.dark-section .inner { max-width: 1300px; margin: 0 auto; }
+
+.dark-label {
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dark-label::before { content:''; display:block; width:24px; height:1px; background:var(--amber); }
+
+.dark-title {
+  font-family: var(--serif-display);
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--parchment);
+  line-height: 1.05;
+  letter-spacing: -1px;
+  margin-bottom: 0.6rem;
+}
+.dark-title em { font-style: italic; color: var(--gold); }
+
+/* Global cheese taxonomy visual */
+.global-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-top: 2.5rem;
+}
+.gg-card {
+  background: rgba(245,237,216,0.05);
+  border: 1px solid rgba(245,237,216,0.1);
+  border-radius: 3px;
+  padding: 1.25rem;
+  transition: background 0.2s;
+}
+.gg-card:hover { background: rgba(245,237,216,0.09); }
+.gg-flag { font-size: 24px; display: block; margin-bottom: 8px; }
+.gg-region { font-family: var(--mono); font-size: 9px; color: var(--amber); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 5px; }
+.gg-cheese { font-family: var(--serif-display); font-size: 20px; font-weight: 700; color: var(--warm); margin-bottom: 5px; font-style: italic; }
+.gg-desc { font-size: 13px; color: rgba(245,237,216,0.5); line-height: 1.55; }
+.gg-card.featured-cheese {
+  border-color: rgba(196,137,42,0.4);
+  background: rgba(196,137,42,0.08);
+}
+.gg-card.featured-cheese .gg-cheese { color: var(--gold); }
+
+/* ===== PAGE NAV (prev/next) ===== */
+.page-nav {
+  background: var(--parchment);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.pn-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 3rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.pn-item {
+  padding: 1.75rem 0;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: background 0.15s;
+}
+.pn-item:first-child { border-right: 1px solid var(--border); padding-right: 2rem; }
+.pn-item:last-child  { padding-left: 2rem; align-items: flex-end; }
+.pn-item:hover { }
+.pn-dir { font-family: var(--mono); font-size: 9.5px; color: var(--muted); letter-spacing: 1.5px; text-transform: uppercase; display: flex; align-items: center; gap: 6px; }
+.pn-title { font-family: var(--serif-display); font-size: 20px; font-weight: 700; color: var(--deep); line-height: 1.2; }
+.pn-sub { font-size: 13px; color: var(--muted); font-style: italic; }
+
+/* ===== REFERENCES ===== */
+.references-section {
+  background: var(--white);
+  border-top: 1px solid var(--border);
+  padding: 4rem 3rem;
+}
+.ref-inner { max-width: 1300px; margin: 0 auto; }
+.ref-label { font-family: var(--mono); font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--sienna); margin-bottom: 1.25rem; }
+.ref-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.ref-list li {
+  display: flex;
+  gap: 1rem;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.65;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-lt);
+}
+.ref-list li:last-child { border-bottom: none; padding-bottom: 0; }
+.ref-num { font-family: var(--mono); font-size: 11px; color: var(--amber); flex-shrink: 0; margin-top: 2px; min-width: 28px; }
+.ref-list li em { font-style: italic; color: var(--earth); }
+.ref-list li a { color: var(--sienna); }
+
+/* ===== FOOTER ===== */
+footer { background: var(--ink); color: var(--parchment); }
+.footer-top {
+  padding: 5rem 3rem 4rem;
+  max-width: 1300px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  gap: 3rem;
+}
+.footer-brand .fb-logo { font-family: var(--serif-display); font-size: 32px; font-weight: 700; color: var(--white); margin-bottom: 0.75rem; }
+.footer-brand .fb-logo span { color: var(--amber); }
+.footer-brand .fb-tagline { font-style: italic; font-size: 15px; color: rgba(245,237,216,0.45); margin-bottom: 1.25rem; }
+.footer-brand p { font-size: 14px; color: rgba(245,237,216,0.4); line-height: 1.7; max-width: 280px; }
+.footer-col h4 { font-family: var(--mono); font-size: 9.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--amber); margin-bottom: 1.25rem; }
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 0.6rem; }
+.footer-col ul li a { font-size: 14px; color: rgba(245,237,216,0.5); text-decoration: none; transition: color 0.15s; font-family: var(--serif-body); }
+.footer-col ul li a:hover { color: var(--parchment); }
+.footer-col ul li a.current-page { color: var(--warm); }
+.footer-bottom {
+  border-top: 1px solid rgba(245,237,216,0.08);
+  padding: 1.5rem 3rem;
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--mono);
+  font-size: 10px;
+  color: rgba(245,237,216,0.3);
+  letter-spacing: 1px;
+}
+.footer-bottom a { color: rgba(245,237,216,0.45); text-decoration: none; }
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up     { animation: fadeUp 0.65s ease forwards; }
+.d1 { animation-delay: 0.08s; opacity: 0; }
+.d2 { animation-delay: 0.2s;  opacity: 0; }
+.d3 { animation-delay: 0.35s; opacity: 0; }
+.d4 { animation-delay: 0.5s;  opacity: 0; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1100px) {
+  .article-wrapper { grid-template-columns: 1fr; }
+  .article-sidebar { display: grid; grid-template-columns: 1fr 1fr; }
+  .sidebar-toc { position: static; }
+  .global-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  nav { padding: 0 1.5rem; }
+  .nav-links { display: none; }
+  .page-hero { padding: 3rem 1.5rem; }
+  .page-hero-inner { grid-template-columns: 1fr; }
+  .article-wrapper { padding: 2.5rem 1.5rem; }
+  .article-sidebar { grid-template-columns: 1fr; }
+  .char-grid { grid-template-columns: 1fr; }
+  .sig-grid  { grid-template-columns: 1fr; }
+  .global-grid { grid-template-columns: 1fr 1fr; }
+  .pn-inner { grid-template-columns: 1fr; }
+  .pn-item:first-child { border-right: none; border-bottom: 1px solid var(--border); padding-right: 0; }
+  .pn-item:last-child  { padding-left: 0; align-items: flex-start; }
+  .references-section { padding: 3rem 1.5rem; }
+  .dark-section { padding: 3.5rem 1.5rem; }
+  .footer-top { grid-template-columns: 1fr; }
+  .breadcrumb { padding: 12px 1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCE BAR -->
+<div class="announce-bar">
+  New Research — <a href="conservation.html">GI Tag for Darjeeling Chhurpi: 2025 Update →</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">Chhurpi</span>
+    <span class="nav-logo-dot">.</span>
+    <span class="nav-logo-org">org</span>
+  </a>
+
+  <ul class="nav-links">
+    <li class="has-dropdown">
+      <a href="about.html" class="active">About Chhurpi</a>
+      <div class="dropdown">
+        <a href="about.html" class="active-page">What is Chhurpi?</a>
+        <a href="history.html">History & Origin</a>
+        <a href="types.html">Types & Varieties</a>
+        <a href="culture.html">Cultural Significance</a>
+      </div>
+    </li>
+    <li class="has-dropdown">
+      <a href="production.html">Production</a>
+      <div class="dropdown">
+        <a href="production.html">How It Is Made</a>
+        <a href="ingredients.html">Milk & Ingredients</a>
+        <a href="tools.html">Traditional Tools</a>
+      </div>
+    </li>
+    <li class="has-dropdown">
+      <a href="nutrition.html">Science</a>
+      <div class="dropdown">
+        <a href="nutrition.html">Nutritional Profile</a>
+        <a href="health.html">Health Benefits</a>
+        <a href="research.html">Research & Studies</a>
+      </div>
+    </li>
+    <li class="has-dropdown">
+      <a href="recipes.html">Culinary</a>
+      <div class="dropdown">
+        <a href="recipes.html">Recipes</a>
+        <a href="marketplace.html">Where to Find</a> <a href="https://churpi.in/churpi">Where to Find Chhurpi</a>
+        <a href="economy.html">Trade & Economy</a>
+      </div>
+    </li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="conservation.html">Conservation</a></li>
+    <li><a href="blog.html">Blog</a></li>
+  </ul>
+
+  <div class="nav-search">
+    <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="7" cy="7" r="4.5" stroke="#9A8570" stroke-width="1.3"/>
+      <path d="M11 11L14 14" stroke="#9A8570" stroke-width="1.3" stroke-linecap="round"/>
+    </svg>
+    Search…
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <a href="index.html">Home</a>
+  <span class="sep">›</span>
+  <a href="about.html">About Chhurpi</a>
+  <span class="sep">›</span>
+  <span class="current">What is Chhurpi?</span>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-pattern"></div>
+  <div class="page-hero-inner">
+
+    <!-- Left: Title -->
+    <div>
+      <div class="ph-label fade-up d1">Page 01 of 18 · About Chhurpi</div>
+      <h1 class="ph-title fade-up d2">
+        What is
+        <em>Chhurpi?</em>
+      </h1>
+      <p class="ph-subtitle fade-up d3">A complete introduction to the ancient cheese of the Himalayas</p>
+      <p class="ph-intro fade-up d3">
+        Chhurpi is an acid-coagulated traditional cheese of the Eastern Himalayas, produced from the milk of yaks and chauri cattle by highland pastoral communities across Nepal, Sikkim, Bhutan, and Darjeeling. It is simultaneously one of the world's oldest, hardest, and most nutritionally concentrated dairy foods — and one of the least documented in Western food scholarship.
+      </p>
+      <div class="ph-tags fade-up d4">
+        <span class="ph-tag">Traditional Dairy</span>
+        <span class="ph-tag">Himalayan Heritage</span>
+        <span class="ph-tag">Acid-Coagulated Cheese</span>
+        <span class="ph-tag">Yak Milk</span>
+        <span class="ph-tag">High-Altitude Food</span>
+      </div>
+    </div>
+
+    <!-- Right: Infobox -->
+    <div class="fade-up d3">
+      <div class="infobox">
+        <div class="ib-header">Chhurpi — Quick Reference</div>
+        <div class="cheese-art">
+          <div class="ca-glow"></div>
+          <div class="cheese-stack">
+            <div class="cs-block cs-b1"></div>
+            <div class="cs-block cs-b2"></div>
+            <div class="cs-block cs-b3"></div>
+            <div class="cs-label">Hard Chhurpi — aged blocks</div>
+          </div>
+        </div>
+        <table class="ib-table">
+          <tr><td>Also known as</td><td>Churpi, Chhurpee, Durkha, Bhakaras</td></tr>
+          <tr><td>Type</td><td>Acid-coagulated hard/soft cheese</td></tr>
+          <tr><td>Origin region</td><td>Eastern Himalayas</td></tr>
+          <tr><td>Countries</td><td>Bhutan, Nepal, India (Sikkim, Arunachal Pradesh) and Tibet </td></tr>
+          <tr><td>Milk source</td><td>Yak, Chauri (hybrid), Cow</td></tr>
+          <tr><td>Coagulation</td><td>Acid (soured whey / plant extract)</td></tr>
+          <tr><td>Texture range</td><td>Soft (fresh) to rock-hard (aged)</td></tr>
+          <tr><td>Protein (hard)</td><td>40–53g per 100g</td></tr>
+          <tr><td>Shelf life</td><td>Days (soft) to several years (hard)</td></tr>
+          <tr><td>GI Status</td><td>Darjeeling Chhurpi (application pending)</td></tr>
+          <tr><td>Heritage status</td><td>Documented by ICAR, NARC, SBB</td></tr>
+        </table>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- MAIN ARTICLE + SIDEBAR -->
+<div class="article-wrapper">
+
+  <!-- ARTICLE BODY -->
+  <article class="article-body">
+
+    <!-- SECTION 1: Definition -->
+    <div class="art-section" id="definition">
+      <div class="section-label">Section 01</div>
+      <h2 class="art-h2">Definition & Overview</h2>
+
+      <p class="art-p">
+        Chhurpi (also spelled <em>churpi</em>, <em>chhurpee</em>, or <em>chürpi</em>) is a traditional dairy product of the Eastern Himalayan region, produced by acid-coagulating the skimmed milk left over after butter extraction from yak, chauri (a yak-cow hybrid), or cow milk. The resulting curd is pressed, shaped, and dried — sometimes for years — yielding a product that ranges from a soft, moist cottage-cheese-like block consumed within days, to an extraordinarily hard, dense piece that can be chewed slowly over several hours and stored at room temperature for months to years without spoilage.
+      </p>
+
+      <p class="art-p">
+        The word <em>chhurpi</em> derives from the Nepali root <em>chhur</em>, meaning whey or the residual liquid after butter removal, and shares etymological ground with the Tibetan <em>churpe</em>, reflecting the deep linguistic connections of trans-Himalayan dairy culture. In different communities, the same product or close variants may be referred to as <em>durkha</em> (in some Sherpa communities), <em>bhakaras</em> (in parts of Nepal), or simply <em>hard cheese</em> in English-language markets where it is increasingly sold as a novelty or pet chew product.
+      </p>
+
+      <div class="highlight-box">
+        <div class="hb-label">Key Distinction</div>
+        <div class="hb-body">
+          Chhurpi is fundamentally an <strong>acid-coagulated cheese</strong>, not a rennet-coagulated one. This places it in the same broad family as paneer, queso blanco, and ricotta — but its subsequent drying and curing process, often lasting months to years, produces a final product unlike any of these, with moisture content as low as 10–15% and protein concentrations exceeding 50g per 100g.
+        </div>
+      </div>
+
+      <p class="art-p">
+        Chhurpi is not a single product but a spectrum. At one end lies <em>soft chhurpi</em> — a fresh, perishable curd resembling a mild cottage cheese, used as a cooking ingredient within days of production. At the other end is <em>hard chhurpi</em> — a dense, amber-coloured block of concentrated protein and calcium that functions simultaneously as a portable food, a long-term store of nutrition, and in some communities, a form of durable currency in barter economies. Between these poles lie smoked variants, semi-dried regional specialities, and cow-milk versions produced at lower altitudes where yaks are not kept.
+      </p>
+    </div>
+
+    <!-- SECTION 2: Characteristics -->
+    <div class="art-section" id="characteristics">
+      <div class="section-label">Section 02</div>
+      <h2 class="art-h2">Key Characteristics</h2>
+
+      <p class="art-p">
+        Several characteristics distinguish chhurpi from other traditional cheeses and make it a uniquely fascinating subject for food historians, nutritional scientists, and ethnographers.
+      </p>
+
+      <div class="char-grid">
+        <div class="char-card">
+          <span class="cc-icon">🪨</span>
+          <div class="cc-title">Exceptional Hardness</div>
+          <div class="cc-body">Hard chhurpi is among the world's densest cheeses by texture. A piece can be chewed slowly for 2–4 hours before softening, releasing nutrition gradually — a practical adaptation for long treks at high altitude where full meals are difficult to prepare.</div>
+        </div>
+        <div class="char-card">
+          <span class="cc-icon">🧬</span>
+          <div class="cc-title">High Protein Density</div>
+          <div class="cc-body">With up to 53g of protein per 100g, hard chhurpi rivals or exceeds most known traditional dairy foods in protein concentration. This results directly from the butter-removal process, which concentrates the casein-rich curd fraction of yak milk.</div>
+        </div>
+        <div class="char-card">
+          <span class="cc-icon">📦</span>
+          <div class="cc-title">Extraordinary Shelf Life</div>
+          <div class="cc-body">With moisture content below 15%, hard chhurpi does not require refrigeration and can be stored for months or years at room temperature in cool, dry conditions — a critical property for communities in areas with no electricity or refrigeration infrastructure.</div>
+        </div>
+        <div class="char-card">
+          <span class="cc-icon">🏔️</span>
+          <div class="cc-title">High-Altitude Adaptation</div>
+          <div class="cc-body">Chhurpi production is intrinsically linked to high-altitude yak pastoralism. Yak milk, richer in fat, protein, and conjugated linoleic acid (CLA) than lowland bovine milk, produces a nutritionally superior product — one specifically adapted to the caloric demands of life above 3,000 metres.</div>
+        </div>
+        <div class="char-card">
+          <span class="cc-icon">🎨</span>
+          <div class="cc-title">Sensory Profile</div>
+          <div class="cc-body">Soft chhurpi is mild and slightly tangy, similar in flavour to paneer. Hard chhurpi develops a concentrated, nutty, slightly smoky flavour with extended drying. Smoke-cured variants carry complex phenolic notes from juniper or rhododendron wood, with deep umami character.</div>
+        </div>
+        <div class="char-card">
+          <span class="cc-icon">🌿</span>
+          <div class="cc-title">Natural Production</div>
+          <div class="cc-body">Traditional chhurpi uses no artificial preservatives, stabilisers, or rennet. Preservation is achieved entirely through moisture reduction and, in smoked variants, the antimicrobial properties of wood smoke. It is inherently a whole, minimally processed food.</div>
+        </div>
+      </div>
+
+      <div class="pull-quote">
+        <p>"In no other traditional cheese does the act of chewing become so profoundly meditative. To eat hard chhurpi is to understand high-altitude time — slow, deliberate, and deeply sustaining."</p>
+        <cite>— Jyoti P. Tamang, Himalayan Fermented Foods: Microbiology, Nutrition, and Ethnic Values (2010)</cite>
+      </div>
+    </div>
+
+    <!-- SECTION 3: Classification -->
+    <div class="art-section" id="classification">
+      <div class="section-label">Section 03</div>
+      <h2 class="art-h2">Classification in World Cheese Taxonomy</h2>
+
+      <p class="art-p">
+        In the taxonomy of global cheese traditions, chhurpi occupies a distinctive position that challenges several assumptions embedded in Western cheesemaking scholarship. The dominant tradition in European cheese — upon which most academic classification systems are based — relies on animal rennet (or microbial/plant substitutes) for coagulation. Chhurpi uses acid coagulation exclusively, placing it within the so-called "fresh acid cheese" family. Yet the subsequent drying process elevates it into territory occupied by aged hard cheeses, creating a classification problem that no existing Western framework resolves cleanly.
+      </p>
+
+      <div class="taxonomy">
+        <div class="tx-label">Taxonomic Classification — Chhurpi</div>
+        <div class="tx-row">
+          <span class="tx-rank">Category</span>
+          <span class="tx-val">Traditional Dairy Product</span>
+        </div>
+        <div class="tx-row">
+          <span class="tx-rank">Type</span>
+          <span class="tx-val">Acid-Coagulated Cheese / Dried Curd Product</span>
+        </div>
+        <div class="tx-row">
+          <span class="tx-rank">Sub-type</span>
+          <span class="tx-val">Soft fresh / Hard dried / Smoked cured</span>
+        </div>
+        <div class="tx-row">
+          <span class="tx-rank">Milk family</span>
+          <span class="tx-val">Bovidae — Yak (<em>Bos grunniens</em>), Chauri hybrid, Cow (<em>Bos taurus</em>)</span>
+          <span class="tx-sci">Bos grunniens</span>
+        </div>
+        <div class="tx-row">
+          <span class="tx-rank">Coagulant</span>
+          <span class="tx-val">Acid (soured whey / plant extract) — No rennet</span>
+        </div>
+        <div class="tx-row">
+          <span class="tx-rank">Rennet use</span>
+          <span class="tx-val">None — distinct from European hard cheese tradition</span>
+        </div>
+        <div class="tx-row">
+          <span class="tx-rank">Moisture class</span>
+          <span class="tx-val">Soft: high moisture (&gt;60%) | Hard: extra-hard (&lt;15%)</span>
+        </div>
+        <div class="tx-row">
+          <span class="tx-rank">Tradition family</span>
+          <span class="tx-val">Himalayan / Central Asian pastoral dairy</span>
+        </div>
+      </div>
+
+      <p class="art-p">
+        Food scholars have increasingly recognised that Asian and African dairy traditions — including chhurpi, Mongolian <em>aaruul</em>, Central Asian <em>qurut</em>, and Ethiopian <em>ayib</em> — represent independent evolutionary branches of human cheese-making that developed parallel to, not derivative of, European traditions. Chhurpi's relationship to Tibetan and Central Asian dried curd traditions is particularly well-documented through trade route archaeology and comparative linguistic analysis.
+      </p>
+
+      <h3 class="art-h3">Chhurpi Among Analogous World Cheeses</h3>
+      <p class="art-p">
+        The following comparison situates chhurpi within a global framework of acid-coagulated or dried-curd dairy traditions — illustrating both the shared principles and the distinctive characteristics of the Himalayan product.
+      </p>
+
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Region</th>
+            <th>Milk</th>
+            <th>Coagulation</th>
+            <th>Moisture</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Chhurpi (hard)</td>
+            <td>Eastern Himalayas</td>
+            <td>Yak / Chauri</td>
+            <td>Acid (soured whey)</td>
+            <td>Below 15%</td>
+          </tr>
+          <tr>
+            <td>Aaruul</td>
+            <td>Mongolia</td>
+            <td>Horse / Cow</td>
+            <td>Natural souring</td>
+            <td>Below 20%</td>
+          </tr>
+          <tr>
+            <td>Qurut</td>
+            <td>Central Asia</td>
+            <td>Sheep / Goat</td>
+            <td>Acid (yogurt base)</td>
+            <td>Below 25%</td>
+          </tr>
+          <tr>
+            <td>Paneer</td>
+            <td>South Asia</td>
+            <td>Cow / Buffalo</td>
+            <td>Acid (lemon / vinegar)</td>
+            <td>50–60%</td>
+          </tr>
+          <tr>
+            <td>Ricotta (salata)</td>
+            <td>Southern Italy</td>
+            <td>Sheep / Cow</td>
+            <td>Acid (whey-based)</td>
+            <td>30–45%</td>
+          </tr>
+          <tr>
+            <td>Queso Blanco</td>
+            <td>Latin America</td>
+            <td>Cow</td>
+            <td>Acid (vinegar)</td>
+            <td>45–55%</td>
+          </tr>
+          <tr>
+            <td>Ayib</td>
+            <td>Ethiopia</td>
+            <td>Cow / Goat</td>
+            <td>Natural souring</td>
+            <td>60–75%</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-box">
+        <strong>Researcher's Note:</strong> The comparison above is intentionally limited to acid-coagulated or naturally soured products. Rennet-based hard cheeses (Parmigiano-Reggiano, Manchego, aged Cheddar) coagulate through an entirely different biochemical mechanism and are not directly comparable in production lineage, even where final moisture content is similar.
+      </div>
+    </div>
+
+    <!-- SECTION 4: Varieties -->
+    <div class="art-section" id="varieties">
+      <div class="section-label">Section 04</div>
+      <h2 class="art-h2">The Spectrum of Chhurpi</h2>
+
+      <p class="art-p">
+        There is no single chhurpi. The term encompasses a continuum of products defined by their milk source, degree of drying, and curing method. The four primary categories recognised in ethnographic and food science literature are documented below. A full treatment of each is available on the <a href="types.html">Types & Varieties</a> page.
+      </p>
+
+      <div class="variety-list">
+        <a href="types.html#soft" class="vl-item">
+          <div class="vl-num">01</div>
+          <div class="vl-body">
+            <div class="vl-name">Soft Chhurpi</div>
+            <div class="vl-local">Palu · Fresh Churpi · Chhurpi Mula</div>
+            <div class="vl-desc">The fresh, perishable form produced immediately after pressing. Moist (60–70% moisture), mild in flavour, similar in texture to farmers' cheese or paneer. Consumed within 2–5 days. Used in achar (pickled salads), stews, curries, and as a table condiment. The most widely produced form by volume. Available year-round in Himalayan markets.</div>
+          </div>
+        </a>
+        <a href="types.html#hard" class="vl-item">
+          <div class="vl-num">02</div>
+          <div class="vl-body">
+            <div class="vl-name">Hard Chhurpi</div>
+            <div class="vl-local">Durkha · Bhakaras · Hard Churpi</div>
+            <div class="vl-desc">The iconic aged form — sun-dried and/or hung above cooking fires for weeks to years until moisture drops below 15%. Rock-hard, amber to pale yellow in colour, with a concentrated, nutty, slightly tangy flavour. Chewed very slowly over hours. The primary form traded historically and the basis of the global dog-chew export market. Protein content can reach 53g per 100g.</div>
+          </div>
+        </a>
+        <a href="types.html#smoked" class="vl-item">
+          <div class="vl-num">03</div>
+          <div class="vl-body">
+            <div class="vl-name">Smoked Chhurpi</div>
+            <div class="vl-local">Bhutanese Chhurpi · Juniper-Smoked</div>
+            <div class="vl-desc">Produced primarily in Bhutan and parts of highland Sikkim. Pressed curd is cured specifically over slow-burning juniper, rhododendron, or pine wood for extended periods, producing a distinctly darker exterior (mahogany to deep brown), complex smoky phenolic flavour, and medium-hard texture (moisture 15–25%). Considered a culinary speciality rather than a purely functional food.</div>
+          </div>
+        </a>
+        <a href="types.html#cow" class="vl-item">
+          <div class="vl-num">04</div>
+          <div class="vl-body">
+            <div class="vl-name">Cow-Milk Chhurpi</div>
+            <div class="vl-local">Darjeeling Chhurpi · Lowland Variety</div>
+            <div class="vl-desc">Produced at lower altitudes (below 2,500m) where yaks and chauri cattle are unavailable or uneconomical. Uses full-fat or skimmed cow milk. Lower fat and protein content than yak-milk variants, milder flavour, softer texture. The most commercially accessible form — widely sold in Darjeeling, Siliguri, and urban markets across the northeastern states. More affordable but considered less prestigious by traditionalists.</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- SECTION 5: Significance -->
+    <div class="art-section" id="significance">
+      <div class="section-label">Section 05</div>
+      <h2 class="art-h2">Why Chhurpi Matters</h2>
+
+      <p class="art-p">
+        Chhurpi's significance extends well beyond its role as a foodstuff. It sits at the intersection of multiple scholarly fields — food anthropology, high-altitude physiology, historical trade network analysis, traditional knowledge documentation, and contemporary food heritage law. Understanding chhurpi fully requires engaging with all of these dimensions simultaneously.
+      </p>
+
+      <div class="sig-grid">
+        <div class="sig-card">
+          <span class="sig-icon">🏛️</span>
+          <div class="sig-title">Historical Evidence</div>
+          <div class="sig-body">Chhurpi provides material evidence for 4,000+ years of yak pastoralism, trans-Himalayan trade routes, and the development of food preservation technologies in high-altitude environments without access to salt in the quantities available to lowland civilisations.</div>
+        </div>
+        <div class="sig-card">
+          <span class="sig-icon">🧬</span>
+          <div class="sig-title">Nutritional Science</div>
+          <div class="sig-body">The protein and calcium concentrations in hard chhurpi are among the highest recorded for any traditional whole food. Ongoing research into its probiotic content, CLA levels, and bioavailability has significant implications for functional food development.</div>
+        </div>
+        <div class="sig-card">
+          <span class="sig-icon">🌿</span>
+          <div class="sig-title">Conservation Urgency</div>
+          <div class="sig-body">Traditional knowledge of chhurpi production is eroding rapidly as yak populations decline due to climate change and younger generations migrate to urban centres. Documentation is time-sensitive — many master producers are elderly women with no successors trained in their techniques.</div>
+        </div>
+        <div class="sig-card">
+          <span class="sig-icon">⚖️</span>
+          <div class="sig-title">Intellectual Property</div>
+          <div class="sig-body">The global dog-chew market — worth hundreds of millions of dollars annually — is built almost entirely on traditional chhurpi production knowledge. Yet producers in Sikkim, Nepal, and Darjeeling receive minimal benefit. GI tag movements and fair trade frameworks are attempting to address this disparity.</div>
+        </div>
+        <div class="sig-card">
+          <span class="sig-icon">🙏</span>
+          <div class="sig-title">Living Culture</div>
+          <div class="sig-body">For Sherpa, Bhutia, Tamang, Gurung, and Lepcha communities, chhurpi is not a historical artefact — it is a living element of daily life, religious practice, seasonal economy, and cultural identity. Its documentation must be approached with appropriate respect for these living traditions.</div>
+        </div>
+        <div class="sig-card">
+          <span class="sig-icon">🌍</span>
+          <div class="sig-title">Global Food Heritage</div>
+          <div class="sig-body">Chhurpi represents an independently evolved branch of dairy technology — as significant in world food heritage terms as Roquefort, Parmigiano-Reggiano, or Gouda — yet receives a fraction of the scholarly and policy attention afforded to European counterparts.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 6: How to Use This Resource -->
+    <div class="art-section" id="using">
+      <div class="section-label">Section 06</div>
+      <h2 class="art-h2">How to Use This Resource</h2>
+
+      <p class="art-p">
+        Chhurpi.org is structured as an 18-page encyclopaedic reference, designed for readers approaching the subject from different angles. The following pathways are suggested based on your primary research interest:
+      </p>
+
+      <div class="highlight-box">
+        <div class="hb-label">For Food Historians & Anthropologists</div>
+        <div class="hb-body">
+          Begin with <strong><a href="history.html">History & Origin</a></strong> → <strong><a href="culture.html">Cultural Significance</a></strong> → <strong><a href="economy.html">Trade & Economy</a></strong> → <strong><a href="regions.html">Regional Profiles</a></strong>. The <strong><a href="research.html">Research & Studies</a></strong> page contains an annotated bibliography of primary and secondary sources.
+        </div>
+      </div>
+
+      <div class="highlight-box" style="border-top-color: var(--sienna);">
+        <div class="hb-label" style="color: var(--sienna);">For Nutritional Scientists & Food Technologists</div>
+        <div class="hb-body">
+          Begin with <strong><a href="nutrition.html">Nutritional Profile</a></strong> → <strong><a href="health.html">Health Benefits</a></strong> → <strong><a href="production.html">How It Is Made</a></strong> → <strong><a href="ingredients.html">Milk & Ingredients</a></strong>. All nutritional data is sourced from peer-reviewed literature with full citations.
+        </div>
+      </div>
+
+      <div class="highlight-box" style="border-top-color: var(--earth);">
+        <div class="hb-label" style="color: var(--earth);">For Culinary Researchers & Food Writers</div>
+        <div class="hb-body">
+          Begin with <strong><a href="types.html">Types & Varieties</a></strong> → <strong><a href="recipes.html">Recipes</a></strong> → <strong><a href="marketplace.html">Where to Find Chhurpi</a></strong>. The <strong><a href="gallery.html">Gallery</a></strong> provides documentary visual context for sensory and aesthetic research.
+		</div>
+      </div>
+
+      <p class="art-p">
+        All content on chhurpi.org is available under a Creative Commons Attribution-ShareAlike 4.0 licence unless otherwise noted. We encourage researchers to cite this resource, build upon it, and — where possible — contribute corrections, additions, or original field research through the <a href="contact.html">Contact & Contribute</a> page.
+      </p>
+    </div>
+
+  </article>
+
+  <!-- SIDEBAR -->
+  <aside class="article-sidebar">
+
+    <!-- Table of Contents -->
+    <div class="sidebar-toc">
+      <div class="toc-header">On This Page</div>
+      <ul class="toc-list">
+        <li><a href="#definition"  class="active"><span class="toc-num">01</span> Definition & Overview</a></li>
+        <li><a href="#characteristics"><span class="toc-num">02</span> Key Characteristics</a></li>
+        <li><a href="#classification"><span class="toc-num">03</span> Classification</a></li>
+        <li><a href="#varieties"><span class="toc-num">04</span> The Spectrum of Chhurpi</a></li>
+        <li><a href="#significance"><span class="toc-num">05</span> Why Chhurpi Matters</a></li>
+        <li><a href="#using"><span class="toc-num">06</span> How to Use This Resource</a></li>
+      </ul>
+    </div>
+
+    <!-- Quick Facts -->
+    <div class="sidebar-facts">
+      <div class="sf-header">At a Glance</div>
+      <div class="sf-row"><span class="sf-key">Scientific name (milk source)</span><span class="sf-val">Bos grunniens (Yak)</span></div>
+      <div class="sf-row"><span class="sf-key">Protein — hard variety</span><span class="sf-val">40–53g per 100g</span></div>
+      <div class="sf-row"><span class="sf-key">Moisture — hard variety</span><span class="sf-val">Below 15%</span></div>
+      <div class="sf-row"><span class="sf-key">Altitude of production</span><span class="sf-val">2,000 – 5,500 m</span></div>
+      <div class="sf-row"><span class="sf-key">Shelf life (hard)</span><span class="sf-val">Months to years</span></div>
+      <div class="sf-row"><span class="sf-key">Coagulation method</span><span class="sf-val">Acid (no rennet)</span></div>
+      <div class="sf-row"><span class="sf-key">Primary communities</span><span class="sf-val">Sherpa, Bhutia, Tamang, Gurung, Lepcha</span></div>
+    </div>
+
+    <!-- Related Pages -->
+    <div class="sidebar-related">
+      <div class="sr-header">Related Pages</div>
+      <a href="history.html" class="sr-link">
+        <span class="sr-icon">🏛️</span>
+        <div class="sr-text">
+          <span class="sr-title">History & Origin</span>
+          <span class="sr-sub">Page 02 · Ancient roots</span>
+        </div>
+      </a>
+      <a href="types.html" class="sr-link">
+        <span class="sr-icon">🧀</span>
+        <div class="sr-text">
+          <span class="sr-title">Types & Varieties</span>
+          <span class="sr-sub">Page 03 · All variants</span>
+        </div>
+      </a>
+      <a href="production.html" class="sr-link">
+        <span class="sr-icon">⚗️</span>
+        <div class="sr-text">
+          <span class="sr-title">How It Is Made</span>
+          <span class="sr-sub">Page 04 · Production</span>
+        </div>
+      </a>
+      <a href="nutrition.html" class="sr-link">
+        <span class="sr-icon">🧬</span>
+        <div class="sr-text">
+          <span class="sr-title">Nutritional Profile</span>
+          <span class="sr-sub">Page 07 · Science & data</span>
+        </div>
+      </a>
+      <a href="culture.html" class="sr-link">
+        <span class="sr-icon">🙏</span>
+        <div class="sr-text">
+          <span class="sr-title">Cultural Significance</span>
+          <span class="sr-sub">Page 09 · Heritage</span>
+        </div>
+      </a>
+      <a href="conservation.html" class="sr-link">
+        <span class="sr-icon">🌿</span>
+        <div class="sr-text">
+          <span class="sr-title">Conservation</span>
+          <span class="sr-sub">Page 15 · GI tag & threats</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- Cite This Page -->
+    <div class="sidebar-cite">
+      <div class="sc-label">Cite This Page</div>
+      <p class="sc-text">Chhurpi.org (2025). "What is Chhurpi?" <em>Chhurpi.org: The Himalayan Cheese Encyclopedia</em>. Retrieved from https://chhurpi.org/about.html</p>
+      <button class="sc-copy" onclick="navigator.clipboard.writeText('Chhurpi.org (2025). \"What is Chhurpi?\" Chhurpi.org: The Himalayan Cheese Encyclopedia. Retrieved from https://chhurpi.org/about.html'); this.textContent='Copied ✓'; setTimeout(()=>this.textContent='Copy Citation',2000)">Copy Citation</button>
+    </div>
+
+  </aside>
+</div>
+
+<!-- GLOBAL CHEESE CONTEXT SECTION -->
+<div class="dark-section">
+  <div class="inner">
+    <div class="dark-label">Global Context</div>
+    <h2 class="dark-title">Chhurpi Among <em>World Cheese Traditions</em></h2>
+    <p style="font-size:17px; color:rgba(245,237,216,0.6); max-width:680px; line-height:1.75; margin-top:0.5rem;">
+      Acid-coagulated and dried-curd dairy traditions exist across every pastoral culture in the world. Chhurpi is the Himalayan branch of a universal human innovation — and one of its most nutritionally remarkable expressions.
+    </p>
+
+    <div class="global-grid">
+      <div class="gg-card featured-cheese">
+        <span class="gg-flag">🏔️</span>
+        <div class="gg-region">Eastern Himalayas</div>
+        <div class="gg-cheese">Chhurpi</div>
+        <div class="gg-desc">Yak / chauri milk. Acid-coagulated. Dried months to years. Protein up to 53g/100g. The world's hardest traditional cheese by texture.</div>
+      </div>
+      <div class="gg-card">
+        <span class="gg-flag">🐎</span>
+        <div class="gg-region">Mongolia</div>
+        <div class="gg-cheese">Aaruul</div>
+        <div class="gg-desc">Horse or cow milk. Naturally soured curd. Sun-dried on rooftops. Hard, crumbly texture. Central to Mongolian nomadic provisioning.</div>
+      </div>
+      <div class="gg-card">
+        <span class="gg-flag">🌾</span>
+        <div class="gg-region">Central Asia</div>
+        <div class="gg-cheese">Qurut</div>
+        <div class="gg-desc">Sheep, goat, or cow milk. Yogurt-based acid coagulation. Dried into hard balls. Ubiquitous from Kazakhstan to Afghanistan as trail food.</div>
+      </div>
+      <div class="gg-card">
+        <span class="gg-flag">🇮🇳</span>
+        <div class="gg-region">South Asia</div>
+        <div class="gg-cheese">Paneer</div>
+        <div class="gg-desc">Cow or buffalo milk. Acid-coagulated with lemon juice or vinegar. Pressed but not dried. Fresh, soft, high moisture — the closest relative in the Indian subcontinent.</div>
+      </div>
+      <div class="gg-card">
+        <span class="gg-flag">🇪🇹</span>
+        <div class="gg-region">Ethiopia</div>
+        <div class="gg-cheese">Ayib</div>
+        <div class="gg-desc">Cow or goat milk. Naturally soured. Crumbly fresh cheese. Served with injera. Represents Africa's independent acid-coagulation dairy tradition.</div>
+      </div>
+      <div class="gg-card">
+        <span class="gg-flag">🇲🇽</span>
+        <div class="gg-region">Latin America</div>
+        <div class="gg-cheese">Queso Blanco</div>
+        <div class="gg-desc">Cow milk. Acid-coagulated with vinegar or citrus. Fresh, high moisture. The New World's most widespread acid-coagulated cheese tradition.</div>
+      </div>
+      <div class="gg-card">
+        <span class="gg-flag">🇮🇹</span>
+        <div class="gg-region">Southern Italy</div>
+        <div class="gg-cheese">Ricotta Salata</div>
+        <div class="gg-desc">Sheep whey. Acid-coagulated. Pressed and salted. Dried for weeks. One of Europe's few dried acid-curd cheeses — a distant parallel to chhurpi's drying process.</div>
+      </div>
+      <div class="gg-card">
+        <span class="gg-flag">🇳🇴</span>
+        <div class="gg-region">Scandinavia</div>
+        <div class="gg-cheese">Brunost</div>
+        <div class="gg-desc">Whey-based. Heat-caramelised. Dense, brown, sweet-salty. Unique Scandinavian whey cheese — another example of cultures maximising dairy by-products as chhurpi does with tara (skimmed milk).</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE NAVIGATION -->
+<div class="page-nav">
+  <div class="pn-inner">
+    <a href="index.html" class="pn-item">
+      <span class="pn-dir">← Previous</span>
+      <span class="pn-title">Homepage</span>
+      <span class="pn-sub">Return to chhurpi.org</span>
+    </a>
+    <a href="history.html" class="pn-item">
+      <span class="pn-dir">Next →</span>
+      <span class="pn-title">History & Origin</span>
+      <span class="pn-sub">Page 02 · Ancient roots and trade routes</span>
+    </a>
+  </div>
+</div>
+
+<!-- REFERENCES -->
+<div class="references-section">
+  <div class="ref-inner">
+    <div class="ref-label">References & Sources</div>
+    <ol class="ref-list">
+      <li>
+        <span class="ref-num">[1]</span>
+        <span>Tamang, J.P. (2010). <em>Himalayan Fermented Foods: Microbiology, Nutrition, and Ethnic Values.</em> CRC Press, Boca Raton, FL. pp. 183–214.</span>
+      </li>
+      <li>
+        <span class="ref-num">[2]</span>
+        <span>Pal, M., Dudhatra, G.B., Kumar, A., & Alade, K.K. (2017). "Chhurpi: A Traditional Hard Cheese of the Himalayan Region." <em>Journal of Dairy, Veterinary & Animal Research</em>, 6(5), 134–137.</span>
+      </li>
+      <li>
+        <span class="ref-num">[3]</span>
+        <span>ICAR–National Research Centre on Yak (2016). <em>Annual Report 2015–16: Yak Milk Composition and Traditional Processing.</em> Dirang, Arunachal Pradesh: ICAR-NRCY. pp. 44–58.</span>
+      </li>
+      <li>
+        <span class="ref-num">[4]</span>
+        <span>Roka, L., Bhujel, R., & Rai, S. (2020). <em>Chhurpi Production and Quality Assessment in Sikkim.</em> Sikkim State Council of Science & Technology Technical Report No. SCAST-2020-D04.</span>
+      </li>
+      <li>
+        <span class="ref-num">[5]</span>
+        <span>Nepal Agriculture Research Council (2018). <em>Value Chain Analysis of Traditional Dairy Products in Nepal's Mountain Districts.</em> Khumaltar, Lalitpur: NARC Food Technology Division. pp. 22–41.</span>
+      </li>
+      <li>
+        <span class="ref-num">[6]</span>
+        <span>Chettri, M. (2013). "Ethnic Identity and the Market: The Chhurpi Trade in Darjeeling." <em>Contributions to Indian Sociology</em>, 47(1), 65–95. doi:10.1177/0069966712466804.</span>
+      </li>
+      <li>
+        <span class="ref-num">[7]</span>
+        <span>Bray, J., & Tashi, N. (Eds.) (2005). <em>Ladakhi Histories: Local and Regional Perspectives.</em> Leiden: Brill. (Chapter 7: Dairy products in trans-Himalayan trade, pp. 142–161.)</span>
+      </li>
+      <li>
+        <span class="ref-num">[8]</span>
+        <span>Fox, P.F., Guinee, T.P., Cogan, T.M., & McSweeney, P.L.H. (2017). <em>Fundamentals of Cheese Science</em> (2nd ed.). New York: Springer. (Chapter 2: Acid-coagulated cheeses, pp. 45–82.)</span>
+      </li>
+    </ol>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="fb-logo">Chhurpi<span>.</span>org</div>
+      <div class="fb-tagline">The Ancient Himalayan Cheese</div>
+      <p>An open knowledge resource dedicated to the documentation, research, and preservation of Himalayan chhurpi traditions. All content is peer-reviewed and intended for scholarly and educational use.</p>
+    </div>
+    <div class="footer-col">
+      <h4>About Chhurpi</h4>
+      <ul>
+        <li><a href="about.html" class="current-page">What is Chhurpi?</a></li>
+        <li><a href="history.html">History & Origin</a></li>
+        <li><a href="types.html">Types & Varieties</a></li>
+        <li><a href="culture.html">Cultural Significance</a></li>
+        <li><a href="regions.html">Regional Profiles</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Production & Science</h4>
+      <ul>
+        <li><a href="production.html">How It Is Made</a></li>
+        <li><a href="ingredients.html">Milk & Ingredients</a></li>
+        <li><a href="tools.html">Traditional Tools</a></li>
+        <li><a href="nutrition.html">Nutritional Profile</a></li>
+        <li><a href="health.html">Health Benefits</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Culinary & Market</h4>
+      <ul>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="marketplace.html">Where to Find</a></li>
+        <li><a href="economy.html">Trade & Economy</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="conservation.html">Conservation</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="research.html">Research & Studies</a></li>
+        <li><a href="blog.html">Research Blog</a></li>
+        <li><a href="contact.html">Contact & Contribute</a></li>
+        <li><a href="contact.html#cite">Cite This Site</a></li>
+        <li><a href="contact.html#media">Media Inquiries</a></li>  
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 chhurpi.org — Open Knowledge Resource · Itanagar, Arunachal Pradesh</span>
+    <span><a href="contact.html">Contact</a> &nbsp;·&nbsp; Content available under <a href="#">CC BY-SA 4.0</a></span>
+  </div>
+</footer>
+
+<script>
+/* ---- Active TOC on scroll ---- */
+const tocLinks = document.querySelectorAll('.toc-list li a');
+const sections = document.querySelectorAll('.art-section[id]');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      tocLinks.forEach(l => l.classList.remove('active'));
+      const match = document.querySelector(`.toc-list li a[href="#${entry.target.id}"]`);
+      if (match) match.classList.add('active');
+    }
+  });
+}, { rootMargin: '-15% 0px -70% 0px' });
+
+sections.forEach(s => observer.observe(s));
+
+/* ---- Smooth scroll ---- */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+
+/* ---- Animate elements on scroll ---- */
+const fadeEls = document.querySelectorAll('.char-card, .vl-item, .sig-card, .gg-card, .variety-list .vl-item');
+const fadeObserver = new IntersectionObserver(entries => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+      fadeObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+fadeEls.forEach((el, i) => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(16px)';
+  el.style.transition = `opacity 0.5s ease ${i * 0.06}s, transform 0.5s ease ${i * 0.06}s`;
+  fadeObserver.observe(el);
+});
+</script>
+
+</body>
+</html>

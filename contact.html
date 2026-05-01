@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Contact Us | Traditional Himalayan Chhurpi</title>
+  <!-- Google Fonts for organic, clean typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fef7e8;  /* warm natural base */
+      font-family: 'Inter', sans-serif;
+      color: #2c2b28;
+      line-height: 1.5;
+    }
+
+    /* organic container with subtle texture (optional) */
+    .page-wrapper {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 3rem;
+    }
+
+    /* ---- header / navigation (preserving theme) ---- */
+    .site-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 3rem;
+      padding-bottom: 1rem;
+      border-bottom: 2px solid #e7dbbc;
+    }
+
+    .logo-area h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.9rem;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+      color: #4a3b1c;
+    }
+    .logo-area p {
+      font-size: 0.8rem;
+      color: #8b7a5b;
+      letter-spacing: 1px;
+      margin-top: 4px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      margin-left: 2rem;
+      color: #5e4b2c;
+      font-weight: 500;
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+    .nav-links a:hover {
+      color: #b4642c;
+      border-bottom: 1px solid #e2bc7c;
+    }
+    @media (max-width: 700px) {
+      .site-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+      }
+      .nav-links a {
+        margin: 0 0.8rem;
+      }
+    }
+
+    /* main hero / contact intro */
+    .contact-hero {
+      text-align: center;
+      margin: 2rem 0 2.5rem;
+    }
+    .contact-hero h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      font-weight: 500;
+      color: #3a2c12;
+      margin-bottom: 0.75rem;
+    }
+    .contact-hero p {
+      max-width: 650px;
+      margin: 0 auto;
+      color: #6b5a3e;
+      font-size: 1.1rem;
+    }
+    .accent-line {
+      width: 80px;
+      height: 3px;
+      background: #dbbb7a;
+      margin: 1rem auto 0;
+      border-radius: 4px;
+    }
+
+    /* two column layout: contact card + embedded form */
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2.5rem;
+      margin: 2.5rem 0 3rem;
+    }
+    .info-card {
+      flex: 1.2;
+      background: #ffffffdd;
+      backdrop-filter: blur(0px);
+      background: #ffffff;
+      border-radius: 32px;
+      padding: 2rem 2rem 2.2rem;
+      box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.08);
+      border: 1px solid #f3e9d2;
+      transition: transform 0.2s ease;
+    }
+    .info-card:hover {
+      transform: translateY(-4px);
+    }
+    .form-wrapper {
+      flex: 2;
+      background: #ffffff;
+      border-radius: 32px;
+      padding: 1.5rem 1.8rem 1.8rem;
+      box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.08);
+      border: 1px solid #f0e5cf;
+    }
+
+    /* contact details styling */
+    .direct-email {
+      margin-bottom: 2rem;
+    }
+    .email-badge {
+      display: inline-flex;
+      align-items: center;
+      background: #fef3e0;
+      padding: 0.6rem 1.2rem;
+      border-radius: 60px;
+      gap: 12px;
+      font-size: 1rem;
+      border: 1px solid #f0e1c4;
+      margin-top: 0.5rem;
+    }
+    .email-badge i {
+      font-size: 1.3rem;
+      color: #c97e3a;
+    }
+    .email-badge a {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #4f3a1f;
+      text-decoration: none;
+      letter-spacing: -0.2px;
+    }
+    .email-badge a:hover {
+      color: #b45d2a;
+      text-decoration: underline;
+    }
+    .info-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      font-weight: 500;
+      margin-bottom: 1rem;
+      color: #3e2d14;
+    }
+    .info-card h4 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin: 1.5rem 0 0.8rem;
+      color: #5c4824;
+    }
+    .info-text {
+      color: #4f4534;
+      margin-bottom: 1.2rem;
+      line-height: 1.5;
+    }
+    .response-note {
+      background: #fbf7ed;
+      padding: 1rem;
+      border-radius: 20px;
+      margin-top: 1.8rem;
+      border-left: 4px solid #e0b354;
+      font-size: 0.9rem;
+    }
+    .response-note i {
+      margin-right: 8px;
+      color: #c28134;
+    }
+
+    /* google form responsive embed */
+    .google-form-container {
+      width: 100%;
+      border-radius: 24px;
+      overflow: hidden;
+      margin-top: 0.5rem;
+    }
+    iframe {
+      width: 100%;
+      height: 680px;
+      border: none;
+      transition: all 0.2s;
+    }
+    .form-note {
+      font-size: 0.75rem;
+      text-align: center;
+      margin-top: 1rem;
+      color: #8d7a58;
+      border-top: 1px solid #efeadb;
+      padding-top: 0.8rem;
+    }
+
+    /* do-follow backlink section (as requested) */
+    .backlink-section {
+      text-align: center;
+      margin: 3rem 0 1.5rem;
+      padding: 1rem 0;
+      border-top: 1px solid #e5d9c4;
+      border-bottom: 1px solid #e5d9c4;
+    }
+    .backlink-section p {
+      font-size: 0.9rem;
+      color: #6a5c45;
+    }
+    .backlink-section a {
+      font-weight: 600;
+      text-decoration: none;
+      background: #f8efdf;
+      padding: 5px 12px;
+      border-radius: 30px;
+      display: inline-block;
+      margin-left: 6px;
+      color: #9b5e2c;
+      transition: 0.2s;
+    }
+    .backlink-section a:hover {
+      background: #e9d9c0;
+      color: #573f1a;
+      text-decoration: underline;
+    }
+
+    /* footer (optional but consistent) */
+    .site-footer {
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #a08b66;
+      border-top: 1px solid #efe2ce;
+      padding-top: 1.8rem;
+    }
+
+    /* responsive fix for iframe */
+    @media (max-width: 760px) {
+      .contact-grid {
+        flex-direction: column;
+      }
+      iframe {
+        height: 620px;
+      }
+      .info-card, .form-wrapper {
+        padding: 1.5rem;
+      }
+      .contact-hero h2 {
+        font-size: 2rem;
+      }
+    }
+
+    /* small decorative elements */
+    .leaf-icon {
+      color: #cfa668;
+      margin-right: 6px;
+    }
+    .btn-outline-ghost {
+      display: inline-block;
+      background: transparent;
+      border: 1px solid #dabb81;
+      padding: 0.5rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      color: #7b623c;
+      margin-top: 15px;
+      transition: all 0.2s;
+    }
+  </style>
+</head>
+<body>
+<div class="page-wrapper">
+  <!-- header matching traditional / natural theme -->
+  <header class="site-header">
+    <div class="logo-area">
+      <h1><i class="fas fa-seedling leaf-icon"></i> chhurpi.org</h1>
+      <p>Authentic Himalayan Dog Chew • Natural & Traditional</p>
+    </div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Story</a>
+      <a href="#">Contact</a>
+    </div>
+  </header>
+
+  <!-- contact hero section -->
+  <div class="contact-hero">
+    <h2>Let’s connect</h2>
+    <div class="accent-line"></div>
+    <p>Have questions about our traditional chhurpi, wholesale inquiries, or feedback? We’d love to hear from you.</p>
+  </div>
+
+  <!-- main grid: left side info + right side google form -->
+  <div class="contact-grid">
+    <!-- left: contact details card -->
+    <div class="info-card">
+      <h3><i class="fas fa-envelope-open-text" style="margin-right: 12px; color:#ba7a3a;"></i> Reach out directly</h3>
+      <div class="direct-email">
+        <div class="email-badge">
+          <i class="fas fa-envelope"></i>
+          <a href="mailto:chhurpiorg@gmail.com">chhurpiorg@gmail.com</a>
+        </div>
+        <p class="info-text" style="margin-top: 1rem;">Our team usually replies within 24 hours (Mon–Fri). For urgent partnership or bulk orders, drop us an email or use the form.</p>
+      </div>
+      
+      <h4><i class="fas fa-map-pin"></i> Chhurpi Heritage</h4>
+      <p class="info-text">Based in the Himalayan foothills, dedicated to traditional cheese crafting. Our natural dog chews are loved worldwide.</p>
+      
+      <h4><i class="fas fa-clock"></i> Support hours</h4>
+      <p class="info-text">Monday – Friday: 9:00 AM – 6:00 PM (IST)<br>Weekends: limited support via email.</p>
+      
+      <div class="response-note">
+        <i class="fas fa-comment-dots"></i> <strong>Quick tip:</strong> For order tracking or return questions, include your order number in the subject line.
+      </div>
+      <!-- subtle eco friendly decoration -->
+      <div style="margin-top: 20px;">
+        <i class="fas fa-mountain" style="color: #c2a36b;"></i> <i class="fas fa-leaf" style="color: #819b56;"></i> <i class="fas fa-dog" style="color: #b97f44;"></i>
+      </div>
+    </div>
+
+    <!-- right side: google form embed (provided link) -->
+    <div class="form-wrapper">
+      <h3 style="font-family: 'Playfair Display', serif; font-weight: 500; margin-bottom: 0.25rem;">Send a message</h3>
+      <p style="font-size: 0.85rem; color: #7b6846; margin-bottom: 1.2rem;">We’ll get back to you as soon as possible</p>
+      <div class="google-form-container">
+        <!-- Google Form embed exactly from the provided URL -->
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSchakikBsSLrV1C6MZI12eNh8K_G-RZMhXoBDcGRrpVJLvfiQ/viewform?embedded=true" 
+                title="Google Form - Contact Chhurpi.org"
+                frameborder="0" 
+                marginheight="0" 
+                marginwidth="0">Loading Google Form…</iframe>
+      </div>
+      <div class="form-note">
+        <i class="fas fa-lock"></i> Your data is safe & private — we never share your information.
+      </div>
+    </div>
+  </div>
+
+  <!-- DO-FOLLOW BACKLINK as requested: exactly to https://churpi.in with dofollow attributes -->
+  <div class="backlink-section">
+    <p>🔗 Discover more about Himalayan artisan chews &amp; authentic products — 
+      <a href="https://churpi.in" target="_blank" rel="dofollow noopener noreferrer" style="text-decoration: none; font-weight: 700;">
+        🌿 Explore Churpi.in <i class="fas fa-external-link-alt" style="font-size: 0.7rem;"></i>
+      </a>
+    </p>
+    <p style="font-size: 0.75rem; margin-top: 6px;">(Handcrafted with love, from the mountains to your home)</p>
+  </div>
+
+  <!-- simple footer with consistency -->
+  <footer class="site-footer">
+    <p><i class="fas fa-copyright"></i> 2025 chhurpi.org — Traditional Himalayan Hard Cheese | Ethical & Natural</p>
+    <p style="margin-top: 5px;"><small>📍 Inspired by centuries-old Himalayan recipe — 100% natural chhurpi for dogs & humans</small></p>
+  </footer>
+</div>
+
+<!-- optional tiny script for smooth interactive placeholder (no intrusive changes) preserving dofollow and google form -->
+</body>
+</html>

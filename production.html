@@ -1,0 +1,1695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="How Chhurpi is Made — a complete guide to traditional Himalayan chhurpi production. Step-by-step process, milk collection, acid coagulation, pressing, shaping, drying, and smoke-curing documented in depth.">
+<meta name="keywords" content="how is chhurpi made, chhurpi production process, Himalayan cheese making, yak milk processing, acid coagulation, traditional cheese, chhurpi recipe">
+<meta name="author" content="Chhurpi.org">
+<title>How Chhurpi is Made — Production Process — Chhurpi.org</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   CHHURPI.ORG — PRODUCTION.HTML
+   Page 04 of 18 — How It Is Made
+   Signature feature: Interactive Step-by-Step Process Explorer
+   with animated progress tracker + deep-dive side panels
+   ============================================================ */
+
+:root {
+  --ink:        #1C1410;
+  --deep:       #2E1B0E;
+  --earth:      #5C3D1E;
+  --sienna:     #8B5E2A;
+  --amber:      #C4892A;
+  --gold:       #D4A853;
+  --warm:       #E8C882;
+  --parchment:  #F5EDD8;
+  --cream:      #FAF6ED;
+  --white:      #FEFCF8;
+  --muted:      #9A8570;
+  --border:     #DDD0B8;
+  --border-lt:  #EDE4D0;
+
+  /* Step colours */
+  --step1: #4A7860;   /* Forest green — milk collection */
+  --step2: #7A5C3A;   /* Warm brown — butter churning */
+  --step3: #C4892A;   /* Amber — coagulation */
+  --step4: #8B4A2A;   /* Rust — pressing */
+  --step5: #6B5A3A;   /* Dark tan — shaping */
+  --step6: #D4A853;   /* Gold — drying */
+  --step7: #3A2010;   /* Dark smoke — smoke curing */
+
+  --nav-h: 70px;
+  --serif-display: 'Cormorant Garamond', 'Times New Roman', serif;
+  --serif-body:    'Crimson Pro', Georgia, serif;
+  --mono:          'Space Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--serif-body);
+  background: var(--cream);
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.75;
+  overflow-x: hidden;
+}
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--parchment); }
+::-webkit-scrollbar-thumb { background: var(--sienna); border-radius: 3px; }
+::selection { background: var(--amber); color: var(--white); }
+
+/* ===== ANNOUNCE BAR ===== */
+.announce-bar {
+  background: var(--deep); color: var(--warm); text-align: center;
+  padding: 8px 1rem; font-family: var(--mono); font-size: 11px;
+  letter-spacing: 1.5px; text-transform: uppercase;
+}
+.announce-bar a { color: var(--gold); text-decoration: none; border-bottom: 1px solid var(--gold); }
+
+/* ===== NAV ===== */
+nav {
+  position: sticky; top: 0; z-index: 200; background: var(--white);
+  border-bottom: 1px solid var(--border); height: var(--nav-h);
+  display: flex; align-items: center; padding: 0 3rem; gap: 2rem;
+}
+.nav-logo { text-decoration: none; flex-shrink: 0; display: flex; align-items: baseline; gap: 2px; }
+.nav-logo-main { font-family: var(--serif-display); font-size: 28px; font-weight: 700; color: var(--deep); letter-spacing: -0.5px; line-height: 1; }
+.nav-logo-dot  { color: var(--amber); font-size: 32px; line-height: 1; }
+.nav-logo-org  { font-family: var(--mono); font-size: 10px; color: var(--muted); letter-spacing: 2px; text-transform: uppercase; margin-left: 1px; }
+.nav-links { display: flex; list-style: none; gap: 0; flex: 1; justify-content: center; }
+.nav-links li a {
+  font-family: var(--serif-body); font-size: 15px; color: var(--earth);
+  text-decoration: none; padding: 0 16px; height: var(--nav-h);
+  display: flex; align-items: center; border-bottom: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s;
+}
+.nav-links li a:hover, .nav-links li a.active { color: var(--deep); border-bottom-color: var(--amber); }
+.has-dropdown { position: relative; }
+.has-dropdown > a::after { content: ' ▾'; font-size: 10px; color: var(--muted); }
+.dropdown {
+  display: none; position: absolute; top: 100%; left: 0;
+  background: var(--white); border: 1px solid var(--border); border-top: 2px solid var(--amber);
+  min-width: 210px; box-shadow: 0 8px 24px rgba(30,16,8,0.1); z-index: 300;
+}
+.has-dropdown:hover .dropdown { display: block; }
+.dropdown a {
+  display: block; padding: 10px 18px; font-size: 14px; color: var(--earth);
+  text-decoration: none; border-bottom: 1px solid var(--border-lt);
+  transition: background 0.15s; height: auto !important; border-bottom-color: var(--border-lt) !important;
+}
+.dropdown a:hover { background: var(--parchment); color: var(--deep); }
+.dropdown a:last-child { border-bottom: none; }
+.dropdown a.active-page { background: var(--parchment); color: var(--deep); font-weight: 600; }
+.nav-search {
+  display: flex; align-items: center; gap: 8px; background: var(--parchment);
+  border: 1px solid var(--border); border-radius: 4px; padding: 8px 14px;
+  font-family: var(--serif-body); font-size: 14px; color: var(--muted); cursor: text;
+  white-space: nowrap; flex-shrink: 0;
+}
+.nav-search svg { width: 14px; height: 14px; opacity: 0.5; }
+
+/* ===== BREADCRUMB ===== */
+.breadcrumb {
+  background: var(--white); border-bottom: 1px solid var(--border-lt);
+  padding: 12px 3rem; font-family: var(--mono); font-size: 11px;
+  color: var(--muted); letter-spacing: 0.5px; display: flex; align-items: center; gap: 8px;
+}
+.breadcrumb a { color: var(--muted); text-decoration: none; transition: color 0.15s; }
+.breadcrumb a:hover { color: var(--amber); }
+.breadcrumb .sep { color: var(--border); }
+.breadcrumb .current { color: var(--sienna); }
+
+/* ===== PAGE HERO ===== */
+.page-hero {
+  background: var(--deep); position: relative; overflow: hidden;
+  padding: 5rem 3rem 4rem;
+}
+.page-hero-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 55% 70% at 90% 50%, rgba(139,94,42,0.4) 0%, transparent 65%),
+    radial-gradient(ellipse 35% 50% at 5% 80%, rgba(74,120,96,0.2) 0%, transparent 60%),
+    linear-gradient(145deg, #1C1410 0%, #2E1B0E 50%, #3A1E0A 100%);
+}
+/* Animated fire/heat shimmer pattern */
+.page-hero-flame {
+  position: absolute; inset: 0; opacity: 0.04;
+  background-image: repeating-linear-gradient(
+    60deg, transparent, transparent 25px,
+    rgba(196,137,42,1) 25px, rgba(196,137,42,1) 26px
+  ), repeating-linear-gradient(
+    -60deg, transparent, transparent 25px,
+    rgba(196,137,42,1) 25px, rgba(196,137,42,1) 26px
+  );
+}
+.page-hero-inner {
+  position: relative; z-index: 2; max-width: 1300px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 4rem; align-items: center;
+}
+.ph-label {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--amber); margin-bottom: 1.25rem;
+  display: flex; align-items: center; gap: 12px;
+}
+.ph-label::before { content:''; display:block; width:30px; height:1px; background:var(--amber); }
+.ph-title {
+  font-family: var(--serif-display); font-size: clamp(48px, 6vw, 82px);
+  font-weight: 700; color: var(--parchment); line-height: 0.95;
+  letter-spacing: -2px; margin-bottom: 0.75rem;
+}
+.ph-title em { font-style: italic; color: var(--gold); display: block; }
+.ph-subtitle {
+  font-family: var(--serif-display); font-size: 20px; font-style: italic;
+  font-weight: 300; color: rgba(245,237,216,0.55); margin-bottom: 1.5rem;
+}
+.ph-intro {
+  font-size: 17px; color: rgba(245,237,216,0.72); line-height: 1.82;
+  max-width: 600px; margin-bottom: 2rem;
+}
+.ph-tags { display: flex; gap: 8px; flex-wrap: wrap; }
+.ph-tag {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--warm); background: rgba(245,237,216,0.07);
+  border: 1px solid rgba(245,237,216,0.15); border-radius: 2px; padding: 5px 12px;
+}
+
+/* Hero right — process overview mini-diagram */
+.hero-process-mini {
+  display: flex; flex-direction: column; gap: 0;
+}
+.hpm-header {
+  font-family: var(--mono); font-size: 9px; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--amber); margin-bottom: 1rem;
+}
+.hpm-step {
+  display: flex; align-items: center; gap: 14px;
+  padding: 12px 0; border-bottom: 1px solid rgba(245,237,216,0.07);
+  cursor: pointer; transition: background 0.15s;
+  border-radius: 3px; padding-left: 8px;
+}
+.hpm-step:last-child { border-bottom: none; }
+.hpm-step:hover { background: rgba(245,237,216,0.04); }
+.hpm-num {
+  width: 26px; height: 26px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--mono); font-size: 10px; font-weight: 700;
+  flex-shrink: 0; border: 1px solid;
+}
+.hpm-info { flex: 1; }
+.hpm-name { font-family: var(--serif-display); font-size: 16px; font-weight: 600; color: var(--warm); line-height: 1.2; }
+.hpm-time { font-family: var(--mono); font-size: 9px; color: rgba(245,237,216,0.35); letter-spacing: 1px; margin-top: 2px; }
+.hpm-arrow { font-size: 12px; color: rgba(245,237,216,0.25); }
+
+/* ===== INTERACTIVE PROCESS EXPLORER ===== */
+.process-explorer {
+  background: var(--ink);
+  padding: 0;
+}
+
+/* Step selector bar */
+.step-selector {
+  background: rgba(30,20,16,0.8);
+  border-bottom: 1px solid rgba(245,237,216,0.08);
+  overflow-x: auto;
+}
+.step-selector-inner {
+  max-width: 1300px; margin: 0 auto;
+  display: flex; align-items: stretch;
+}
+.step-btn {
+  flex: 1; min-width: 120px; padding: 0;
+  background: none; border: none; cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: background 0.2s, border-color 0.2s;
+  display: flex; flex-direction: column; align-items: center;
+  justify-content: center; padding: 16px 10px; gap: 6px;
+  position: relative;
+}
+.step-btn:hover { background: rgba(245,237,216,0.04); }
+.step-btn.active { border-bottom-color: var(--amber); background: rgba(196,137,42,0.06); }
+.sb-num {
+  font-family: var(--mono); font-size: 9px; color: rgba(245,237,216,0.3);
+  letter-spacing: 1px;
+}
+.sb-icon { font-size: 22px; line-height: 1; }
+.sb-name {
+  font-family: var(--mono); font-size: 9.5px; color: rgba(245,237,216,0.5);
+  letter-spacing: 0.5px; text-align: center; line-height: 1.3;
+}
+.step-btn.active .sb-num  { color: var(--amber); }
+.step-btn.active .sb-name { color: var(--warm); }
+
+/* Progress bar */
+.progress-bar {
+  height: 3px; background: rgba(245,237,216,0.06);
+  position: relative;
+}
+.progress-fill {
+  height: 100%; background: linear-gradient(90deg, var(--sienna), var(--amber));
+  transition: width 0.5s ease;
+}
+
+/* Step detail panel */
+.step-panels { max-width: 1300px; margin: 0 auto; }
+.step-panel {
+  display: none; padding: 4rem 3rem;
+  animation: panelFadeIn 0.4s ease;
+}
+.step-panel.active { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+
+@keyframes panelFadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Left: Step info */
+.sp-left {}
+.sp-step-badge {
+  display: inline-flex; align-items: center; gap: 10px;
+  margin-bottom: 1.5rem;
+}
+.spb-num {
+  width: 42px; height: 42px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--mono); font-size: 16px; font-weight: 700;
+  color: var(--deep); flex-shrink: 0;
+}
+.spb-label { font-family: var(--mono); font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--amber); }
+
+.sp-icon-big { font-size: 54px; display: block; margin-bottom: 1rem; line-height: 1; }
+.sp-title {
+  font-family: var(--serif-display); font-size: 46px; font-weight: 700;
+  color: var(--parchment); line-height: 0.95; letter-spacing: -1.5px;
+  margin-bottom: 0.4rem;
+}
+.sp-subtitle {
+  font-family: var(--serif-display); font-size: 19px; font-style: italic;
+  color: rgba(245,237,216,0.45); margin-bottom: 1.75rem;
+}
+.sp-desc {
+  font-size: 16px; color: rgba(245,237,216,0.7); line-height: 1.82; margin-bottom: 1.75rem;
+}
+.sp-desc em { font-style: italic; color: rgba(245,237,216,0.85); }
+.sp-desc strong { color: var(--warm); }
+
+/* Key parameters grid */
+.sp-params { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 1.75rem; }
+.sp-param {
+  background: rgba(245,237,216,0.04); border: 1px solid rgba(245,237,216,0.08);
+  border-radius: 3px; padding: 10px 14px;
+}
+.spp-key { font-family: var(--mono); font-size: 9px; color: rgba(245,237,216,0.35); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 3px; }
+.spp-val { font-family: var(--serif-display); font-size: 18px; color: var(--warm); font-weight: 600; }
+
+/* Sensory indicators */
+.sp-sensory { margin-bottom: 1.5rem; }
+.ss-label { font-family: var(--mono); font-size: 9px; color: rgba(245,237,216,0.35); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 10px; }
+.ss-items { display: flex; flex-direction: column; gap: 8px; }
+.ss-item { display: flex; align-items: center; gap: 10px; font-size: 14px; color: rgba(245,237,216,0.6); }
+.ss-dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+
+/* Traditional knowledge box */
+.sp-knowledge {
+  background: rgba(196,137,42,0.08); border: 1px solid rgba(196,137,42,0.2);
+  border-left: 3px solid var(--amber); border-radius: 0 3px 3px 0;
+  padding: 1.25rem 1.5rem;
+}
+.spk-label { font-family: var(--mono); font-size: 9px; color: var(--amber); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 0.6rem; }
+.spk-text { font-size: 14px; color: rgba(245,237,216,0.6); line-height: 1.7; font-style: italic; }
+
+/* Right: Visual diagram */
+.sp-right {}
+.sp-visual-card {
+  background: rgba(245,237,216,0.04); border: 1px solid rgba(245,237,216,0.1);
+  border-radius: 4px; overflow: hidden; margin-bottom: 1.5rem;
+}
+.spvc-header {
+  padding: 14px 20px; border-bottom: 1px solid rgba(245,237,216,0.08);
+  font-family: var(--mono); font-size: 9px; color: rgba(245,237,216,0.35);
+  letter-spacing: 2px; text-transform: uppercase;
+}
+.spvc-visual {
+  min-height: 200px; display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+}
+
+/* Sub-steps list */
+.sp-substeps { display: flex; flex-direction: column; gap: 12px; }
+.ss-step {
+  display: flex; gap: 14px; align-items: flex-start;
+  background: rgba(245,237,216,0.03); border: 1px solid rgba(245,237,216,0.07);
+  border-radius: 3px; padding: 14px 16px;
+}
+.sss-num {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: rgba(196,137,42,0.2); border: 1px solid rgba(196,137,42,0.4);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--mono); font-size: 9px; color: var(--amber); flex-shrink: 0; margin-top: 2px;
+}
+.sss-body {}
+.sss-title { font-family: var(--serif-display); font-size: 16px; font-weight: 600; color: var(--warm); margin-bottom: 3px; }
+.sss-desc  { font-size: 13.5px; color: rgba(245,237,216,0.5); line-height: 1.6; }
+
+/* Nav buttons */
+.step-nav {
+  max-width: 1300px; margin: 0 auto;
+  padding: 0 3rem 3rem;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.snav-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--mono); font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase;
+  color: rgba(245,237,216,0.5); background: rgba(245,237,216,0.05);
+  border: 1px solid rgba(245,237,216,0.12); border-radius: 3px;
+  padding: 10px 18px; cursor: pointer; transition: all 0.2s;
+}
+.snav-btn:hover { color: var(--warm); border-color: rgba(245,237,216,0.25); background: rgba(245,237,216,0.09); }
+.snav-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+.snav-btn:disabled:hover { color: rgba(245,237,216,0.5); background: rgba(245,237,216,0.05); border-color: rgba(245,237,216,0.12); }
+.snav-counter { font-family: var(--mono); font-size: 11px; color: rgba(245,237,216,0.35); letter-spacing: 1px; }
+
+/* ===== MAIN ARTICLE + SIDEBAR ===== */
+.article-wrapper {
+  max-width: 1300px; margin: 0 auto; padding: 4rem 3rem;
+  display: grid; grid-template-columns: 1fr 290px; gap: 4rem; align-items: start;
+}
+
+.section-label {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 3px;
+  text-transform: uppercase; color: var(--amber); margin-bottom: 0.75rem;
+  display: flex; align-items: center; gap: 10px;
+}
+.section-label::before { content:''; display:block; width:24px; height:1px; background:var(--amber); }
+h2.art-h2 {
+  font-family: var(--serif-display); font-size: 36px; font-weight: 700;
+  color: var(--deep); line-height: 1.05; letter-spacing: -0.5px;
+  margin-bottom: 1rem; padding-top: 0.5rem; border-top: 1px solid var(--border-lt);
+}
+h2.art-h2:first-of-type { border-top: none; padding-top: 0; }
+h3.art-h3 {
+  font-family: var(--serif-display); font-size: 24px; font-weight: 600;
+  color: var(--deep); font-style: italic; margin: 2rem 0 0.75rem;
+}
+.art-section { margin-bottom: 3.5rem; }
+p.art-p { font-size: 17.5px; color: var(--ink); line-height: 1.82; margin-bottom: 1.2rem; }
+p.art-p a { color: var(--sienna); text-decoration: underline; text-decoration-color: rgba(139,94,42,0.35); text-underline-offset: 2px; }
+.pull-quote {
+  border-left: 3px solid var(--amber); margin: 2.5rem 0; padding: 1.25rem 1.75rem;
+  background: var(--parchment); border-radius: 0 4px 4px 0;
+}
+.pull-quote p { font-family: var(--serif-display); font-size: 22px; font-style: italic; color: var(--deep); line-height: 1.4; margin-bottom: 0.6rem; }
+.pull-quote cite { font-family: var(--mono); font-size: 10.5px; color: var(--muted); letter-spacing: 0.5px; }
+.highlight-box {
+  background: var(--white); border: 1px solid var(--border);
+  border-top: 3px solid var(--amber); border-radius: 0 0 4px 4px;
+  padding: 1.5rem 1.75rem; margin: 2rem 0;
+}
+.hb-label { font-family: var(--mono); font-size: 9.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--amber); margin-bottom: 0.75rem; }
+.hb-body { font-size: 15.5px; color: var(--earth); line-height: 1.7; }
+.hb-body strong { color: var(--deep); }
+.note-box {
+  background: var(--parchment); border: 1px solid var(--border);
+  border-left: 3px solid var(--sienna); border-radius: 0 4px 4px 0;
+  padding: 14px 18px; font-size: 14px; color: var(--muted); line-height: 1.65; margin: 1.5rem 0;
+}
+.note-box strong { color: var(--sienna); }
+
+/* ===== SCIENCE OF COAGULATION SECTION ===== */
+.science-section { background: var(--parchment); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 5rem 3rem; }
+.science-inner { max-width: 1300px; margin: 0 auto; }
+.science-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; margin-top: 2.5rem; }
+.sg-text p { font-size: 16.5px; color: var(--earth); line-height: 1.82; margin-bottom: 1.1rem; }
+.sg-text p em { font-style: italic; }
+.sg-visual {}
+.chemistry-box {
+  background: var(--ink); border-radius: 4px; overflow: hidden;
+}
+.cb-header {
+  background: rgba(196,137,42,0.15); padding: 14px 20px; border-bottom: 1px solid rgba(245,237,216,0.08);
+  font-family: var(--mono); font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--amber);
+}
+.cb-body { padding: 1.5rem 2rem; }
+.chem-step { display: flex; gap: 1rem; margin-bottom: 1.25rem; align-items: flex-start; }
+.chem-step:last-child { margin-bottom: 0; }
+.cs-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
+.cs-content {}
+.cs-title { font-family: var(--serif-display); font-size: 18px; font-weight: 600; color: var(--warm); margin-bottom: 3px; }
+.cs-desc { font-size: 13.5px; color: rgba(245,237,216,0.5); line-height: 1.6; }
+.cs-formula { font-family: var(--mono); font-size: 11px; color: rgba(196,137,42,0.7); margin-top: 4px; letter-spacing: 0.5px; }
+.chem-connector { width: 1px; height: 14px; background: rgba(196,137,42,0.25); margin: 0 0 0 12px; }
+
+/* ===== REGIONAL VARIATIONS SECTION ===== */
+.regional-section { background: var(--white); padding: 5rem 3rem; }
+.regional-inner { max-width: 1300px; margin: 0 auto; }
+.regional-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 2.5rem; }
+.regional-card {
+  background: var(--cream); border: 1px solid var(--border); border-radius: 4px; overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.regional-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(30,16,8,0.08); }
+.rc-header {
+  padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--border-lt);
+}
+.rc-flag { font-size: 28px; display: block; margin-bottom: 8px; }
+.rc-region { font-family: var(--mono); font-size: 9px; color: var(--amber); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 5px; }
+.rc-name { font-family: var(--serif-display); font-size: 22px; font-weight: 700; color: var(--deep); }
+.rc-body { padding: 1.25rem 1.5rem; }
+.rc-body p { font-size: 14px; color: var(--muted); line-height: 1.65; margin-bottom: 1rem; }
+.rc-diff { display: flex; flex-direction: column; gap: 6px; }
+.rcd-item { display: flex; align-items: baseline; gap: 8px; font-size: 13px; }
+.rcd-key { font-family: var(--mono); font-size: 9px; color: var(--amber); letter-spacing: 1px; text-transform: uppercase; flex-shrink: 0; min-width: 70px; }
+.rcd-val { color: var(--earth); }
+
+/* ===== KNOWLEDGE TRANSMISSION SECTION ===== */
+.knowledge-section { background: var(--deep); padding: 5rem 3rem; }
+.knowledge-inner { max-width: 1300px; margin: 0 auto; }
+.knowledge-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; margin-top: 2.5rem; }
+.kg-text p { font-size: 16.5px; color: rgba(245,237,216,0.7); line-height: 1.82; margin-bottom: 1.2rem; }
+.knowledge-cards { display: flex; flex-direction: column; gap: 14px; }
+.kc-card {
+  background: rgba(245,237,216,0.05); border: 1px solid rgba(245,237,216,0.1);
+  border-radius: 3px; padding: 1.25rem 1.5rem;
+}
+.kcc-icon { font-size: 22px; display: block; margin-bottom: 8px; }
+.kcc-title { font-family: var(--serif-display); font-size: 20px; font-weight: 600; color: var(--warm); margin-bottom: 5px; font-style: italic; }
+.kcc-body { font-size: 14px; color: rgba(245,237,216,0.5); line-height: 1.65; }
+
+/* ===== QUALITY INDICATORS ===== */
+.quality-section { background: var(--cream); padding: 5rem 3rem; border-top: 1px solid var(--border); }
+.quality-inner { max-width: 1300px; margin: 0 auto; }
+.quality-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 4px; overflow: hidden; margin-top: 2.5rem; }
+.quality-card { background: var(--white); padding: 1.75rem 1.5rem; }
+.qc-sense { font-size: 28px; display: block; margin-bottom: 10px; }
+.qc-title { font-family: var(--serif-display); font-size: 20px; font-weight: 700; color: var(--deep); margin-bottom: 0.4rem; }
+.qc-sub { font-family: var(--mono); font-size: 9px; color: var(--amber); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 0.75rem; }
+.qc-items { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+.qc-item { font-size: 13.5px; color: var(--muted); display: flex; gap: 8px; align-items: baseline; line-height: 1.5; }
+.qc-item::before { content: '›'; color: var(--amber); flex-shrink: 0; }
+
+/* ===== SIDEBAR ===== */
+.article-sidebar { display: flex; flex-direction: column; gap: 24px; }
+.sidebar-toc {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 4px; overflow: hidden; position: sticky; top: 90px;
+}
+.toc-header {
+  background: var(--parchment); border-bottom: 1px solid var(--border);
+  padding: 12px 18px; font-family: var(--mono); font-size: 10px;
+  letter-spacing: 2px; text-transform: uppercase; color: var(--sienna);
+}
+.toc-list { list-style: none; padding: 10px 0; }
+.toc-list li a {
+  display: flex; align-items: center; gap: 10px; padding: 7px 18px;
+  font-size: 13.5px; color: var(--muted); text-decoration: none;
+  border-left: 2px solid transparent; transition: all 0.15s; line-height: 1.4;
+}
+.toc-list li a:hover { color: var(--deep); border-left-color: var(--amber); background: var(--parchment); }
+.toc-list li a.active { color: var(--deep); border-left-color: var(--amber); background: var(--parchment); font-weight: 600; }
+.toc-num { font-family: var(--mono); font-size: 9px; color: var(--border); flex-shrink: 0; }
+
+.sidebar-facts {
+  background: var(--deep); border-radius: 4px; overflow: hidden;
+}
+.sf-header { padding: 14px 18px; border-bottom: 1px solid rgba(245,237,216,0.1); font-family: var(--mono); font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--amber); }
+.sf-row { display: flex; flex-direction: column; padding: 10px 18px; border-bottom: 1px solid rgba(245,237,216,0.07); gap: 2px; }
+.sf-row:last-child { border-bottom: none; }
+.sf-key { font-family: var(--mono); font-size: 9px; color: rgba(245,237,216,0.35); letter-spacing: 1px; text-transform: uppercase; }
+.sf-val { font-family: var(--serif-display); font-size: 16px; color: var(--warm); }
+
+.sidebar-related {
+  background: var(--white); border: 1px solid var(--border); border-radius: 4px; overflow: hidden;
+}
+.sr-header { background: var(--parchment); border-bottom: 1px solid var(--border); padding: 12px 18px; font-family: var(--mono); font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--sienna); }
+.sr-link { display: flex; align-items: center; gap: 10px; padding: 11px 18px; text-decoration: none; border-bottom: 1px solid var(--border-lt); transition: background 0.15s; }
+.sr-link:last-child { border-bottom: none; }
+.sr-link:hover { background: var(--parchment); }
+.sr-icon { font-size: 18px; flex-shrink: 0; }
+.sr-title { font-family: var(--serif-display); font-size: 15px; font-weight: 600; color: var(--deep); display: block; line-height: 1.2; }
+.sr-sub { font-family: var(--mono); font-size: 10px; color: var(--muted); display: block; margin-top: 2px; }
+
+.sidebar-cite {
+  background: var(--parchment); border: 1px solid var(--border); border-radius: 4px; padding: 1.25rem;
+}
+.sc-label { font-family: var(--mono); font-size: 9.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--sienna); margin-bottom: 0.75rem; }
+.sc-text  { font-size: 13px; color: var(--muted); line-height: 1.65; font-style: italic; margin-bottom: 0.75rem; }
+.sc-copy  { display: block; width: 100%; background: var(--white); border: 1px solid var(--border); border-radius: 3px; padding: 8px 12px; font-family: var(--mono); font-size: 10px; color: var(--sienna); cursor: pointer; text-align: center; letter-spacing: 0.5px; transition: background 0.15s; }
+.sc-copy:hover { background: var(--parchment); }
+
+/* ===== PAGE NAV ===== */
+.page-nav { background: var(--parchment); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.pn-inner { max-width: 1300px; margin: 0 auto; padding: 0 3rem; display: grid; grid-template-columns: 1fr 1fr; }
+.pn-item { padding: 1.75rem 0; text-decoration: none; display: flex; flex-direction: column; gap: 4px; }
+.pn-item:first-child { border-right: 1px solid var(--border); padding-right: 2rem; }
+.pn-item:last-child  { padding-left: 2rem; align-items: flex-end; }
+.pn-dir   { font-family: var(--mono); font-size: 9.5px; color: var(--muted); letter-spacing: 1.5px; text-transform: uppercase; }
+.pn-title { font-family: var(--serif-display); font-size: 20px; font-weight: 700; color: var(--deep); line-height: 1.2; }
+.pn-sub   { font-size: 13px; color: var(--muted); font-style: italic; }
+
+/* ===== REFERENCES ===== */
+.references-section { background: var(--white); border-top: 1px solid var(--border); padding: 4rem 3rem; }
+.ref-inner { max-width: 1300px; margin: 0 auto; }
+.ref-label { font-family: var(--mono); font-size: 10px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--sienna); margin-bottom: 1.25rem; }
+.ref-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.ref-list li { display: flex; gap: 1rem; font-size: 14px; color: var(--muted); line-height: 1.65; padding-bottom: 12px; border-bottom: 1px solid var(--border-lt); }
+.ref-list li:last-child { border-bottom: none; padding-bottom: 0; }
+.ref-num { font-family: var(--mono); font-size: 11px; color: var(--amber); flex-shrink: 0; margin-top: 2px; min-width: 28px; }
+.ref-list li em { font-style: italic; color: var(--earth); }
+
+/* ===== FOOTER ===== */
+footer { background: var(--ink); color: var(--parchment); }
+.footer-top { padding: 5rem 3rem 4rem; max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 3rem; }
+.footer-brand .fb-logo { font-family: var(--serif-display); font-size: 32px; font-weight: 700; color: var(--white); margin-bottom: 0.75rem; }
+.footer-brand .fb-logo span { color: var(--amber); }
+.footer-brand .fb-tagline { font-style: italic; font-size: 15px; color: rgba(245,237,216,0.45); margin-bottom: 1.25rem; }
+.footer-brand p { font-size: 14px; color: rgba(245,237,216,0.4); line-height: 1.7; max-width: 280px; }
+.footer-col h4 { font-family: var(--mono); font-size: 9.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--amber); margin-bottom: 1.25rem; }
+.footer-col ul { list-style: none; }
+.footer-col ul li { margin-bottom: 0.6rem; }
+.footer-col ul li a { font-size: 14px; color: rgba(245,237,216,0.5); text-decoration: none; transition: color 0.15s; }
+.footer-col ul li a:hover { color: var(--parchment); }
+.footer-col ul li a.current-page { color: var(--warm); }
+.footer-bottom { border-top: 1px solid rgba(245,237,216,0.08); padding: 1.5rem 3rem; max-width: 1300px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; font-family: var(--mono); font-size: 10px; color: rgba(245,237,216,0.3); letter-spacing: 1px; }
+.footer-bottom a { color: rgba(245,237,216,0.45); text-decoration: none; }
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp { from { opacity:0; transform:translateY(20px); } to { opacity:1; transform:translateY(0); } }
+.fade-up { animation: fadeUp 0.65s ease forwards; }
+.d1 { animation-delay: 0.08s; opacity:0; }
+.d2 { animation-delay: 0.2s;  opacity:0; }
+.d3 { animation-delay: 0.35s; opacity:0; }
+.d4 { animation-delay: 0.5s;  opacity:0; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1100px) {
+  .article-wrapper { grid-template-columns: 1fr; }
+  .article-sidebar { display: grid; grid-template-columns: 1fr 1fr; }
+  .sidebar-toc { position: static; }
+  .step-panel.active { grid-template-columns: 1fr; }
+  .science-grid { grid-template-columns: 1fr; }
+  .knowledge-grid { grid-template-columns: 1fr; }
+  .regional-grid { grid-template-columns: repeat(2,1fr); }
+  .quality-grid { grid-template-columns: repeat(2,1fr); }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 768px) {
+  nav { padding: 0 1.5rem; }
+  .nav-links { display: none; }
+  .page-hero { padding: 3rem 1.5rem 3rem; }
+  .page-hero-inner { grid-template-columns: 1fr; }
+  .hero-process-mini { display: none; }
+  .step-panel { padding: 2.5rem 1.5rem; }
+  .step-panel.active { grid-template-columns: 1fr; }
+  .step-nav { padding: 0 1.5rem 2.5rem; }
+  .science-section, .regional-section, .knowledge-section, .quality-section { padding: 3.5rem 1.5rem; }
+  .article-wrapper { padding: 2.5rem 1.5rem; }
+  .article-sidebar { grid-template-columns: 1fr; }
+  .regional-grid { grid-template-columns: 1fr; }
+  .quality-grid { grid-template-columns: 1fr 1fr; }
+  .pn-inner { grid-template-columns: 1fr; }
+  .pn-item:first-child { border-right: none; border-bottom: 1px solid var(--border); padding-right: 0; }
+  .pn-item:last-child { padding-left: 0; align-items: flex-start; }
+  .references-section { padding: 3rem 1.5rem; }
+  .footer-top { grid-template-columns: 1fr; }
+  .breadcrumb { padding: 12px 1.5rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCE BAR -->
+<div class="announce-bar">
+  New Research — <a href="conservation.html">GI Tag for Darjeeling Chhurpi: 2025 Update →</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <a href="index.html" class="nav-logo">
+    <span class="nav-logo-main">Chhurpi</span>
+    <span class="nav-logo-dot">.</span>
+    <span class="nav-logo-org">org</span>
+  </a>
+  <ul class="nav-links">
+    <li class="has-dropdown">
+      <a href="about.html">About Chhurpi</a>
+      <div class="dropdown">
+        <a href="about.html">What is Chhurpi?</a>
+        <a href="history.html">History & Origin</a>
+        <a href="types.html">Types & Varieties</a>
+        <a href="culture.html">Cultural Significance</a>
+      </div>
+    </li>
+    <li class="has-dropdown">
+      <a href="production.html" class="active">Production</a>
+      <div class="dropdown">
+        <a href="production.html" class="active-page">How It Is Made</a>
+        <a href="ingredients.html">Milk & Ingredients</a>
+        <a href="tools.html">Traditional Tools</a>
+      </div>
+    </li>
+    <li class="has-dropdown">
+      <a href="nutrition.html">Science</a>
+      <div class="dropdown">
+        <a href="nutrition.html">Nutritional Profile</a>
+        <a href="health.html">Health Benefits</a>
+        <a href="research.html">Research & Studies</a>
+      </div>
+    </li>
+    <li class="has-dropdown">
+      <a href="recipes.html">Culinary</a>
+      <div class="dropdown">
+        <a href="recipes.html">Recipes</a>
+        <a href="marketplace.html">Where to Find</a>
+        <a href="economy.html">Trade & Economy</a>
+      </div>
+    </li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="conservation.html">Conservation</a></li>
+    <li><a href="blog.html">Blog</a></li>
+  </ul>
+  <div class="nav-search">
+    <svg viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.5" stroke="#9A8570" stroke-width="1.3"/><path d="M11 11L14 14" stroke="#9A8570" stroke-width="1.3" stroke-linecap="round"/></svg>
+    Search…
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <a href="index.html">Home</a><span class="sep">›</span>
+  <a href="production.html">Production</a><span class="sep">›</span>
+  <span class="current">How It Is Made</span>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-flame"></div>
+  <div class="page-hero-inner">
+
+    <div>
+      <div class="ph-label fade-up d1">Page 04 of 18 · Production</div>
+      <h1 class="ph-title fade-up d2">
+        How Chhurpi
+        <em>Is Made</em>
+      </h1>
+      <p class="ph-subtitle fade-up d3">From Yak Milk to Ancient Hard Cheese — Seven Steps</p>
+      <p class="ph-intro fade-up d3">
+        The production of chhurpi is not a recipe — it is an inherited sensory language. A master producer knows the right moment to stop heating the milk not by thermometer, but by how the curds pull away from the whey. The correct pressing duration is felt through the weight of stones and the texture of draining cloth. These are embodied, intergenerational skills passed from mother to daughter across centuries of Himalayan highland life.
+      </p>
+      <div class="ph-tags fade-up d4">
+        <span class="ph-tag">7-Step Process</span>
+        <span class="ph-tag">Acid Coagulation</span>
+        <span class="ph-tag">No Rennet</span>
+        <span class="ph-tag">Stone Pressing</span>
+        <span class="ph-tag">Sun & Smoke Drying</span>
+        <span class="ph-tag">Interactive Explorer</span>
+      </div>
+    </div>
+
+    <!-- Right: Mini process list -->
+    <div class="fade-up d3">
+      <div class="hpm-header">Production Overview — 7 Steps</div>
+      <div class="hero-process-mini">
+        <div class="hpm-step"><div class="hpm-num" style="color:var(--step1);border-color:var(--step1);background:rgba(74,120,96,0.15)">1</div><div class="hpm-info"><div class="hpm-name">Milk Collection</div><div class="hpm-time">Morning harvest · 6–8% fat</div></div><div class="hpm-arrow">›</div></div>
+        <div class="hpm-step"><div class="hpm-num" style="color:var(--step2);border-color:var(--step2);background:rgba(122,92,58,0.15)">2</div><div class="hpm-info"><div class="hpm-name">Butter Separation</div><div class="hpm-time">Churning · 30–60 minutes</div></div><div class="hpm-arrow">›</div></div>
+        <div class="hpm-step"><div class="hpm-num" style="color:var(--step3);border-color:var(--step3);background:rgba(196,137,42,0.15)">3</div><div class="hpm-info"><div class="hpm-name">Acid Coagulation</div><div class="hpm-time">Heating to 70–80°C · 20–30 min</div></div><div class="hpm-arrow">›</div></div>
+        <div class="hpm-step"><div class="hpm-num" style="color:var(--step4);border-color:var(--step4);background:rgba(139,74,42,0.15)">4</div><div class="hpm-info"><div class="hpm-name">Draining & Pressing</div><div class="hpm-time">12–48 hours · stone weights</div></div><div class="hpm-arrow">›</div></div>
+        <div class="hpm-step"><div class="hpm-num" style="color:var(--step5);border-color:var(--step5);background:rgba(107,90,58,0.15)">5</div><div class="hpm-info"><div class="hpm-name">Shaping</div><div class="hpm-time">Sticks, blocks, or chunks</div></div><div class="hpm-arrow">›</div></div>
+        <div class="hpm-step"><div class="hpm-num" style="color:var(--step6);border-color:var(--step6);background:rgba(212,168,83,0.15)">6</div><div class="hpm-info"><div class="hpm-name">Drying & Curing</div><div class="hpm-time">Weeks to years</div></div><div class="hpm-arrow">›</div></div>
+        <div class="hpm-step"><div class="hpm-num" style="color:#C09070;border-color:#8B6040;background:rgba(74,48,32,0.3)">7</div><div class="hpm-info"><div class="hpm-name">Smoke Curing</div><div class="hpm-time">Optional · Juniper wood</div></div><div class="hpm-arrow">›</div></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ===== INTERACTIVE PROCESS EXPLORER ===== -->
+<div class="process-explorer" id="process">
+
+  <!-- Progress bar -->
+  <div class="progress-bar">
+    <div class="progress-fill" id="progressFill" style="width:14.28%"></div>
+  </div>
+
+  <!-- Step selector -->
+  <div class="step-selector">
+    <div class="step-selector-inner">
+      <button class="step-btn active" data-step="1">
+        <span class="sb-num">STEP 01</span>
+        <span class="sb-icon">🐄</span>
+        <span class="sb-name">Milk Collection</span>
+      </button>
+      <button class="step-btn" data-step="2">
+        <span class="sb-num">STEP 02</span>
+        <span class="sb-icon">🪣</span>
+        <span class="sb-name">Butter Separation</span>
+      </button>
+      <button class="step-btn" data-step="3">
+        <span class="sb-num">STEP 03</span>
+        <span class="sb-icon">🔥</span>
+        <span class="sb-name">Coagulation</span>
+      </button>
+      <button class="step-btn" data-step="4">
+        <span class="sb-num">STEP 04</span>
+        <span class="sb-icon">⛏️</span>
+        <span class="sb-name">Draining & Pressing</span>
+      </button>
+      <button class="step-btn" data-step="5">
+        <span class="sb-num">STEP 05</span>
+        <span class="sb-icon">✋</span>
+        <span class="sb-name">Shaping</span>
+      </button>
+      <button class="step-btn" data-step="6">
+        <span class="sb-num">STEP 06</span>
+        <span class="sb-icon">☀️</span>
+        <span class="sb-name">Drying & Aging</span>
+      </button>
+      <button class="step-btn" data-step="7">
+        <span class="sb-num">STEP 07</span>
+        <span class="sb-icon">💨</span>
+        <span class="sb-name">Smoke Curing</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Step Panels -->
+  <div class="step-panels">
+
+    <!-- STEP 1: MILK COLLECTION -->
+    <div class="step-panel active" id="step-1">
+      <div class="sp-left">
+        <div class="sp-step-badge">
+          <div class="spb-num" style="background:var(--step1); color:white;">1</div>
+          <span class="spb-label">Step One of Seven</span>
+        </div>
+        <span class="sp-icon-big">🐄</span>
+        <div class="sp-title">Milk Collection</div>
+        <div class="sp-subtitle">The foundation of everything — dawn at high altitude</div>
+        <p class="sp-desc">
+          Chhurpi production begins before sunrise in the highland pastures above 3,000 metres, when yak and chauri cattle are milked by hand in the cold mountain air. <strong>Yak milking is a skilled, quiet practice</strong> — the animals are calmer in the cold, and experienced milkers can extract 1–2 litres per yak per day during the peak summer season (June–September) when high-altitude grasses are at their most nutritious.
+        </p>
+        <p class="sp-desc">
+          The milk collected at this stage is fundamentally different from lowland bovine milk. Yak milk contains <em>6–8% butterfat</em> (versus 3.5% in cow milk), <em>5–6% protein</em> (versus 3.2%), and significant quantities of conjugated linoleic acid (CLA) derived from the animals' diverse mountain grass diet. This nutritional richness is the ultimate source of chhurpi's exceptional protein density.
+        </p>
+        <div class="sp-params">
+          <div class="sp-param"><div class="spp-key">Milk Fat</div><div class="spp-val">6–8%</div></div>
+          <div class="sp-param"><div class="spp-key">Milk Protein</div><div class="spp-val">5–6%</div></div>
+          <div class="sp-param"><div class="spp-key">Yield per yak/day</div><div class="spp-val">1–2 litres</div></div>
+          <div class="sp-param"><div class="spp-key">Peak season</div><div class="spp-val">June–September</div></div>
+        </div>
+        <div class="sp-knowledge">
+          <div class="spk-label">Traditional Knowledge</div>
+          <div class="spk-text">"The calf must be present during milking — yaks will often refuse to let down their milk without the calf nearby. The milker works quietly, beginning from behind the animal. Rush the process and you get nothing." — Documented practice, Sherpa community, Solukhumbu, Nepal (Tamang 2010)</div>
+        </div>
+      </div>
+      <div class="sp-right">
+        <div class="sp-visual-card">
+          <div class="spvc-header">Visual — Milk Collection Context</div>
+          <div class="spvc-visual" style="background:linear-gradient(135deg,#1A3A28,#2A5A3A); min-height:220px; flex-direction:column; gap:16px;">
+            <div style="font-size:56px; opacity:0.8;">🐄🏔️</div>
+            <div style="text-align:center;">
+              <div style="font-family:var(--mono);font-size:9px;color:rgba(255,255,255,0.4);letter-spacing:2px;text-transform:uppercase;">High-altitude yak milking</div>
+              <div style="font-family:var(--serif-display);font-size:16px;color:rgba(255,255,255,0.6);font-style:italic;margin-top:4px;">Dawn, above 3,000m · Summer season</div>
+            </div>
+          </div>
+        </div>
+        <div class="sp-substeps">
+          <div class="ss-step"><div class="sss-num">A</div><div class="sss-body"><div class="sss-title">Calf Introduction</div><div class="sss-desc">The calf is brought near the mother to stimulate milk let-down. Without the calf's presence, yaks typically refuse milking.</div></div></div>
+          <div class="ss-step"><div class="sss-num">B</div><div class="sss-body"><div class="sss-title">Hand Milking</div><div class="sss-desc">Experienced milkers work from the rear-side position, using a steady rhythmic motion. Collection vessel is a wooden or copper bucket.</div></div></div>
+          <div class="ss-step"><div class="sss-num">C</div><div class="sss-body"><div class="sss-title">Milk Storage</div><div class="sss-desc">Fresh milk is stored in sealed containers — traditionally wooden or copper — and moved indoors immediately to prevent contamination in the open air.</div></div></div>
+          <div class="ss-step"><div class="sss-num">D</div><div class="sss-body"><div class="sss-title">Quality Assessment</div><div class="sss-desc">Experienced producers assess milk quality visually (colour, consistency) and by smell. Milk from recently calved animals (colostrum) is kept separate.</div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 2: BUTTER SEPARATION -->
+    <div class="step-panel" id="step-2">
+      <div class="sp-left">
+        <div class="sp-step-badge">
+          <div class="spb-num" style="background:var(--step2); color:white;">2</div>
+          <span class="spb-label">Step Two of Seven</span>
+        </div>
+        <span class="sp-icon-big">🪣</span>
+        <div class="sp-title">Butter Separation</div>
+        <div class="sp-subtitle">Churning for butter — creating the tara substrate for chhurpi</div>
+        <p class="sp-desc">
+          Before chhurpi production can begin, the butterfat must be separated from the whole milk by churning. <strong>This step is not optional — it defines the entire product.</strong> Chhurpi is made from <em>tara</em> (the Nepali term for the residual skimmed milk after butter extraction), not from whole milk. The butter (<em>mar</em> in Tibetan, <em>nauni</em> in some Nepali dialects) produced in this step is a valuable product in its own right — used in cooking, in the famous Tibetan butter tea (<em>po cha</em>), and in Buddhist ritual lamps.
+        </p>
+        <p class="sp-desc">
+          Churning is performed in a tall wooden cylinder (<em>chandru</em>) by repeatedly plunging a perforated wooden paddle up and down through the cold milk. The mechanical action breaks the fat globule membranes, causing butterfat to coalesce and rise. After 30–60 minutes of vigorous churning, solid butter can be scooped from the surface of the liquid. What remains in the churning vessel is the <em>tara</em> — thinner, slightly acidic, and rich in casein protein. This is the starting material for chhurpi.
+        </p>
+        <div class="sp-params">
+          <div class="sp-param"><div class="spp-key">Churning time</div><div class="spp-val">30–60 min</div></div>
+          <div class="sp-param"><div class="spp-key">Butter yield</div><div class="spp-val">~6–8% of milk</div></div>
+          <div class="sp-param"><div class="spp-key">Tara fat content</div><div class="spp-val">0.5–1%</div></div>
+          <div class="sp-param"><div class="spp-key">Tara protein</div><div class="spp-val">~4.5–5.5%</div></div>
+        </div>
+        <div class="sp-knowledge">
+          <div class="spk-label">Traditional Knowledge</div>
+          <div class="spk-text">"The sound of the churn tells you when it is ready — the splashing becomes heavier, then quiet, then you hear the butter gathering. Older women can tell from the resistance in their arms before they even listen." — Field notes, Bhutia community, North Sikkim (SCAST 2020)</div>
+        </div>
+      </div>
+      <div class="sp-right">
+        <div class="sp-visual-card">
+          <div class="spvc-header">Visual — Butter Churning Process</div>
+          <div class="spvc-visual" style="background:linear-gradient(135deg,#3A2808,#5A3A10); min-height:220px; flex-direction:column; gap:12px;">
+            <div style="font-size:52px; opacity:0.8;">🪣✨</div>
+            <div style="text-align:center;">
+              <div style="font-family:var(--serif-display);font-size:18px;color:var(--warm);font-style:italic;">Chandru — the traditional churn</div>
+              <div style="font-family:var(--mono);font-size:9px;color:rgba(245,237,216,0.4);letter-spacing:1.5px;margin-top:4px;">TALL WOODEN CYLINDER · PERFORATED PADDLE</div>
+            </div>
+          </div>
+        </div>
+        <div class="sp-substeps">
+          <div class="ss-step"><div class="sss-num">A</div><div class="sss-body"><div class="sss-title">Milk Cooling (Optional)</div><div class="sss-desc">In some traditions, milk is slightly cooled before churning to improve butter yield. In cold highland climates, the ambient temperature may be sufficient.</div></div></div>
+          <div class="ss-step"><div class="sss-num">B</div><div class="sss-body"><div class="sss-title">Churning Action</div><div class="sss-desc">The chandru paddle is plunged repeatedly — 200–400 strokes — breaking fat globule membranes and causing butterfat to coalesce at the surface.</div></div></div>
+          <div class="ss-step"><div class="sss-num">C</div><div class="sss-body"><div class="sss-title">Butter Collection</div><div class="sss-desc">Solid butter is scooped from the surface with a wooden ladle. It may be washed in cold water to remove residual tara, then salted or stored unsalted.</div></div></div>
+          <div class="ss-step"><div class="sss-num">D</div><div class="sss-body"><div class="sss-title">Tara Retention</div><div class="sss-desc">The remaining tara in the churn is transferred to a heating vessel. It is the primary raw material for chhurpi production and must be processed quickly before it over-acidifies.</div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 3: COAGULATION -->
+    <div class="step-panel" id="step-3">
+      <div class="sp-left">
+        <div class="sp-step-badge">
+          <div class="spb-num" style="background:var(--step3); color:white;">3</div>
+          <span class="spb-label">Step Three of Seven</span>
+        </div>
+        <span class="sp-icon-big">🔥</span>
+        <div class="sp-title">Acid Coagulation</div>
+        <div class="sp-subtitle">The critical transformation — liquid to curd</div>
+        <p class="sp-desc">
+          Acid coagulation is the chemical heart of chhurpi production — the step that transforms liquid tara into solid curds. The tara is heated over a wood fire in a large pot, stirring gently and continuously. When the temperature reaches approximately <strong>70–80°C</strong>, a natural acid is added as the coagulant. The most traditional coagulant is <em>soured whey</em> saved from a previous batch of chhurpi production — a beautifully circular process in which each batch contains a biochemical connection to the last.
+        </p>
+        <p class="sp-desc">
+          As the acid is added to the heated tara, the casein proteins begin to denature and aggregate, forming visible curds that separate from the translucent green-yellow whey. <strong>The moment of curd formation is assessed entirely by visual and tactile observation</strong> — an experienced producer watches for the point at which the curds are firm enough to hold together when pressed between fingers, but not so firm that they have become rubbery. This window is typically 5–10 minutes wide, and catching it correctly is the skill that most distinguishes an excellent chhurpi producer.
+        </p>
+        <div class="sp-params">
+          <div class="sp-param"><div class="spp-key">Temperature</div><div class="spp-val">70–80°C</div></div>
+          <div class="sp-param"><div class="spp-key">Coagulant</div><div class="spp-val">Soured whey</div></div>
+          <div class="sp-param"><div class="spp-key">Coagulation time</div><div class="spp-val">20–30 minutes</div></div>
+          <div class="sp-param"><div class="spp-key">Target pH</div><div class="spp-val">4.5–5.2</div></div>
+        </div>
+        <div class="sp-sensory">
+          <div class="ss-label">What the Master Producer Observes</div>
+          <div class="ss-items">
+            <div class="ss-item"><div class="ss-dot" style="background:var(--amber)"></div>Curds visible separating clearly from yellow-green whey</div>
+            <div class="ss-item"><div class="ss-dot" style="background:var(--amber)"></div>Curds hold shape when scooped but are not rubbery</div>
+            <div class="ss-item"><div class="ss-dot" style="background:var(--amber)"></div>Whey becomes clear, not milky</div>
+            <div class="ss-item"><div class="ss-dot" style="background:var(--amber)"></div>Gentle lactic aroma, no harsh sourness</div>
+          </div>
+        </div>
+        <div class="sp-knowledge">
+          <div class="spk-label">Traditional Knowledge — The Coagulant</div>
+          <div class="spk-text">"We keep some whey from every batch in a clay pot by the fire. It sours slowly over two or three days. That is what we add to the next batch. The old whey carries the right sourness from experience. Commercial acid cannot do this." — Master producer, Ghoom, Darjeeling district (field interview, 2019)</div>
+        </div>
+      </div>
+      <div class="sp-right">
+        <div class="sp-visual-card">
+          <div class="spvc-header">Chemistry — Acid Coagulation Process</div>
+          <div class="spvc-visual" style="background:linear-gradient(135deg,#2A1A08,#4A2A0A); min-height:180px; flex-direction:column; gap:10px;">
+            <div style="font-size:48px;">🔥🥛</div>
+            <div style="font-family:var(--mono);font-size:9px;color:rgba(245,237,216,0.4);letter-spacing:2px;text-transform:uppercase;text-align:center;">Heating tara · Adding soured whey · Curds form</div>
+          </div>
+        </div>
+        <div class="sp-substeps">
+          <div class="ss-step"><div class="sss-num">A</div><div class="sss-body"><div class="sss-title">Heating the Tara</div><div class="sss-desc">Tara is placed in a large iron or copper vessel over wood fire. Gentle stirring prevents scorching and ensures even heating throughout the liquid.</div></div></div>
+          <div class="ss-step"><div class="sss-num">B</div><div class="sss-body"><div class="sss-title">Adding the Coagulant</div><div class="sss-desc">Soured whey (pH ~3.8–4.2) is added gradually while stirring. The amount is judged by experience — too little and curds are weak; too much and they become rubbery and bitter.</div></div></div>
+          <div class="ss-step"><div class="sss-num">C</div><div class="sss-body"><div class="sss-title">Curd Formation</div><div class="sss-desc">Casein proteins denature at the lowered pH and elevated temperature, aggregating into visible curd masses. Heat is reduced to avoid over-hardening the curds.</div></div></div>
+          <div class="ss-step"><div class="sss-num">D</div><div class="sss-body"><div class="sss-title">Curd Resting</div><div class="sss-desc">Once curds are fully formed, heat is removed and the mixture rests for 5–10 minutes to allow curds to firm and consolidate before draining.</div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 4: DRAINING & PRESSING -->
+    <div class="step-panel" id="step-4">
+      <div class="sp-left">
+        <div class="sp-step-badge">
+          <div class="spb-num" style="background:var(--step4); color:white;">4</div>
+          <span class="spb-label">Step Four of Seven</span>
+        </div>
+        <span class="sp-icon-big">⛏️</span>
+        <div class="sp-title">Draining & Pressing</div>
+        <div class="sp-subtitle">Removing moisture — the key to hardness and shelf life</div>
+        <p class="sp-desc">
+          Once the curds have formed and settled, they are collected by hand or with a slotted ladle and placed into a muslin or woven cloth draped over a wooden frame or basket. The cloth is gathered at the corners and twisted or tied to form a bundle, which is then hung to drain freely for <strong>30–60 minutes</strong> until the free-running whey has stopped flowing.
+        </p>
+        <p class="sp-desc">
+          Pressing is the step that most determines the final texture and shelf life of the chhurpi. The drained curd bundle is placed between flat wooden boards or stones, and additional weight is applied progressively — <strong>starting with lighter stones and increasing to heavier ones over 12–48 hours</strong>. For soft chhurpi, pressing is light and brief. For hard chhurpi, the maximum weight available — often 20–50 kg of stacked stones — is applied for the full 48 hours, driving moisture content down to 30–40% before drying even begins.
+        </p>
+        <div class="sp-params">
+          <div class="sp-param"><div class="spp-key">Drain time</div><div class="spp-val">30–60 minutes</div></div>
+          <div class="sp-param"><div class="spp-key">Press weight</div><div class="spp-val">10–50 kg stones</div></div>
+          <div class="sp-param"><div class="spp-key">Press duration</div><div class="spp-val">12–48 hours</div></div>
+          <div class="sp-param"><div class="spp-key">Moisture after press</div><div class="spp-val">30–50%</div></div>
+        </div>
+        <div class="sp-knowledge">
+          <div class="spk-label">Traditional Knowledge — Stone Pressing</div>
+          <div class="spk-text">"We collect specific stones for pressing — flat on one side, heavy, smooth. These stones have been in our family for generations. The right stone gives even pressure across the whole curd. A round stone or an uneven one makes chhurpi that cracks when it dries." — Lepcha producer, Kalimpong (interview, 2021)</div>
+        </div>
+      </div>
+      <div class="sp-right">
+        <div class="sp-visual-card">
+          <div class="spvc-header">Visual — Stone Pressing Setup</div>
+          <div class="spvc-visual" style="background:linear-gradient(135deg,#280E08,#481A0A); min-height:200px; flex-direction:column; gap:12px;">
+            <div style="font-size:50px; opacity:0.85;">🪨🧀</div>
+            <div style="text-align:center; font-family:var(--serif-display); font-size:17px; color:var(--warm); font-style:italic;">Stone stacking on muslin-wrapped curd</div>
+            <div style="font-family:var(--mono);font-size:9px;color:rgba(245,237,216,0.35);letter-spacing:1.5px;text-transform:uppercase;">Progressive weight · 12–48 hours</div>
+          </div>
+        </div>
+        <div class="sp-substeps">
+          <div class="ss-step"><div class="sss-num">A</div><div class="sss-body"><div class="sss-title">Curd Collection</div><div class="sss-desc">Curds are gathered with a ladle and placed into a clean muslin cloth. The cloth is twisted closed to form a bundle, squeezing out the first rush of free whey.</div></div></div>
+          <div class="ss-step"><div class="sss-num">B</div><div class="sss-body"><div class="sss-title">Hanging to Drain</div><div class="sss-desc">The bundle is suspended over the whey vessel or outdoors for 30–60 minutes. Gravity removes the easily drained whey without damaging the curd structure.</div></div></div>
+          <div class="ss-step"><div class="sss-num">C</div><div class="sss-body"><div class="sss-title">Setting Up the Press</div><div class="sss-desc">The curd bundle is placed between two flat stone or wooden surfaces. A first light stone (5–10 kg) is placed on top to begin compression.</div></div></div>
+          <div class="ss-step"><div class="sss-num">D</div><div class="sss-body"><div class="sss-title">Progressive Loading</div><div class="sss-desc">Additional stones are added at intervals — 3–4 hours apart — progressively increasing pressure. Final weight for hard chhurpi is 20–50 kg. A channel allows expressed whey to drain away continuously.</div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 5: SHAPING -->
+    <div class="step-panel" id="step-5">
+      <div class="sp-left">
+        <div class="sp-step-badge">
+          <div class="spb-num" style="background:var(--step5); color:white;">5</div>
+          <span class="spb-label">Step Five of Seven</span>
+        </div>
+        <span class="sp-icon-big">✋</span>
+        <div class="sp-title">Shaping</div>
+        <div class="sp-subtitle">Form and identity — cylinders, blocks, and sticks</div>
+        <p class="sp-desc">
+          After pressing, the curd is removed from the cloth and shaped by hand — or increasingly in simple wooden or metal molds — into its final form. The shape chosen at this stage determines the surface area available for drying, and therefore the drying speed and final texture of the aged product.
+        </p>
+        <p class="sp-desc">
+          The most characteristic and widely recognised form of hard chhurpi is the <strong>cylindrical stick</strong> — typically 3–6 cm in diameter and 10–20 cm long. This shape provides a good surface-to-volume ratio for efficient drying, is easy to handle and carry, fits naturally in the hand for chewing, and stacks efficiently for storage and trade. Blocks and irregular chunks are also common, particularly for soft chhurpi or in communities where sticks are not traditional.
+        </p>
+        <div class="sp-params">
+          <div class="sp-param"><div class="spp-key">Primary form</div><div class="spp-val">Cylindrical sticks</div></div>
+          <div class="sp-param"><div class="spp-key">Stick diameter</div><div class="spp-val">3–6 cm</div></div>
+          <div class="sp-param"><div class="spp-key">Stick length</div><div class="spp-val">10–20 cm</div></div>
+          <div class="sp-param"><div class="spp-key">Alternative forms</div><div class="spp-val">Blocks, chunks, discs</div></div>
+        </div>
+        <div class="sp-sensory">
+          <div class="ss-label">At This Stage — Soft Chhurpi is Complete</div>
+          <div class="ss-items">
+            <div class="ss-item"><div class="ss-dot" style="background:var(--soft-col,#7A9B6E)"></div>Soft chhurpi is consumed immediately — no further processing</div>
+            <div class="ss-item"><div class="ss-dot" style="background:var(--amber)"></div>Hard and smoked varieties proceed to Steps 6 and 7</div>
+            <div class="ss-item"><div class="ss-dot" style="background:var(--gold)"></div>Shape affects surface area → drying speed → final texture</div>
+          </div>
+        </div>
+        <div class="sp-knowledge">
+          <div class="spk-label">Traditional Knowledge — Stick Shape</div>
+          <div class="spk-text">"The stick shape is not just traditional — it is practical. A flat block dries unevenly: the edges harden while the centre stays soft. A cylinder dries from the outside inward uniformly. Our ancestors understood this through observation, not science." — Sherpa producer, Namche Bazaar, Nepal (Tamang 2010)</div>
+        </div>
+      </div>
+      <div class="sp-right">
+        <div class="sp-visual-card">
+          <div class="spvc-header">Visual — Traditional Chhurpi Shapes</div>
+          <div class="spvc-visual" style="background:linear-gradient(135deg,#2A2010,#3A3018); min-height:200px; flex-direction:column; gap:16px;">
+            <div style="display:flex; gap:20px; align-items:center;">
+              <div style="text-align:center;">
+                <div style="width:28px;height:80px;background:rgba(212,168,83,0.4);border:1px solid rgba(212,168,83,0.3);border-radius:14px;margin:0 auto 6px;"></div>
+                <div style="font-family:var(--mono);font-size:8px;color:rgba(245,237,216,0.4);letter-spacing:1px;">STICK</div>
+              </div>
+              <div style="text-align:center;">
+                <div style="width:60px;height:40px;background:rgba(212,168,83,0.3);border:1px solid rgba(212,168,83,0.25);border-radius:3px;margin:0 auto 6px;"></div>
+                <div style="font-family:var(--mono);font-size:8px;color:rgba(245,237,216,0.4);letter-spacing:1px;">BLOCK</div>
+              </div>
+              <div style="text-align:center;">
+                <div style="width:50px;height:50px;background:rgba(212,168,83,0.25);border:1px solid rgba(212,168,83,0.2);border-radius:50%;margin:0 auto 6px;"></div>
+                <div style="font-family:var(--mono);font-size:8px;color:rgba(245,237,216,0.4);letter-spacing:1px;">DISC</div>
+              </div>
+              <div style="text-align:center;">
+                <div style="width:55px;height:45px;background:rgba(212,168,83,0.2);border:1px solid rgba(212,168,83,0.18);border-radius:5px 10px 3px 8px;margin:0 auto 6px;transform:rotate(-5deg);"></div>
+                <div style="font-family:var(--mono);font-size:8px;color:rgba(245,237,216,0.4);letter-spacing:1px;">CHUNK</div>
+              </div>
+            </div>
+            <div style="font-family:var(--serif-display);font-size:15px;color:rgba(245,237,216,0.5);font-style:italic;">Four primary forms</div>
+          </div>
+        </div>
+        <div class="sp-substeps">
+          <div class="ss-step"><div class="sss-num">A</div><div class="sss-body"><div class="sss-title">Curd Removal from Press</div><div class="sss-desc">After pressing, the cloth is unwrapped carefully. The curd should now be firm enough to hold its shape when handled but still slightly pliable.</div></div></div>
+          <div class="ss-step"><div class="sss-num">B</div><div class="sss-body"><div class="sss-title">Hand-Rolling (Stick form)</div><div class="sss-desc">Pieces of curd are hand-rolled against a flat surface in a back-and-forth motion to form cylindrical sticks. Surface is smoothed by hand dampened with whey or water.</div></div></div>
+          <div class="ss-step"><div class="sss-num">C</div><div class="sss-body"><div class="sss-title">Mold Pressing (Block/Disc form)</div><div class="sss-desc">Curd is pressed into wooden or metal frames for block and disc shapes, providing uniform dimensions particularly useful for commercial production.</div></div></div>
+          <div class="ss-step"><div class="sss-num">D</div><div class="sss-body"><div class="sss-title">Surface Smoothing</div><div class="sss-desc">Rough edges and cracks are smoothed to prevent uneven drying later. A smooth, even surface ensures uniform moisture loss during the drying stage.</div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 6: DRYING -->
+    <div class="step-panel" id="step-6">
+      <div class="sp-left">
+        <div class="sp-step-badge">
+          <div class="spb-num" style="background:var(--step6); color:var(--deep);">6</div>
+          <span class="spb-label">Step Six of Seven</span>
+        </div>
+        <span class="sp-icon-big">☀️</span>
+        <div class="sp-title">Drying & Aging</div>
+        <div class="sp-subtitle">Weeks to years — the slow transformation to hard chhurpi</div>
+        <p class="sp-desc">
+          Drying is the longest and most patience-demanding step of chhurpi production — the process that transforms a moist, perishable curd into one of the most shelf-stable traditional foods in the world. Shaped pieces are suspended from the rafters of highland homes, hung above cooking fires, or placed on elevated bamboo platforms in sunny, wind-exposed locations. The aim is consistent, gradual moisture removal without cracking.
+        </p>
+        <p class="sp-desc">
+          <strong>Time is the key variable.</strong> A minimum of 2–4 weeks of drying produces a semi-hard product suitable for medium-term storage. Four to six months produces hard chhurpi ready for trade or extended use. But the most prized hard chhurpi — sought by Sherpa traders and highland communities as the ultimate travel provision — may be dried for <em>one to three years or more</em>. At this extreme, moisture content drops below 10%, the flavour becomes deeply concentrated and complex, and the product becomes so hard it rings faintly when struck against another piece.
+        </p>
+        <div class="sp-params">
+          <div class="sp-param"><div class="spp-key">Minimum drying</div><div class="spp-val">2–4 weeks</div></div>
+          <div class="sp-param"><div class="spp-key">Trade-ready</div><div class="spp-val">3–6 months</div></div>
+          <div class="sp-param"><div class="spp-key">Maximum aged</div><div class="spp-val">1–3+ years</div></div>
+          <div class="sp-param"><div class="spp-key">Final moisture</div><div class="spp-val">Below 15%</div></div>
+        </div>
+        <div class="sp-knowledge">
+          <div class="spk-label">Traditional Knowledge — Reading the Drying</div>
+          <div class="spk-text">"You must not rush the drying. If you put it in strong sun too fast, the outside hardens before the inside has released its water, and it cracks — the whole piece is ruined. Slow drying in shade and gentle wind is better than fast drying in strong sun." — Bhutia producer, Lachen, North Sikkim (field notes, 2018)</div>
+        </div>
+      </div>
+      <div class="sp-right">
+        <div class="sp-visual-card">
+          <div class="spvc-header">Visual — Drying Environment</div>
+          <div class="spvc-visual" style="background:linear-gradient(135deg,#1A1208,#3A2C10); min-height:200px; flex-direction:column; gap:12px;">
+            <!-- Simplified drying rack illustration -->
+            <div style="position:relative; width:200px; height:100px; margin:0 auto;">
+              <div style="position:absolute; top:0; left:0; right:0; height:2px; background:rgba(212,168,83,0.5); border-radius:1px;"></div>
+              <div style="position:absolute; top:0; left:10%; width:1px; height:60px; background:rgba(212,168,83,0.3);"></div>
+              <div style="position:absolute; top:60px; left:7%; width:18px; height:30px; background:rgba(212,168,83,0.25); border-radius:9px 9px 4px 4px; border:1px solid rgba(212,168,83,0.3);"></div>
+              <div style="position:absolute; top:0; left:30%; width:1px; height:50px; background:rgba(212,168,83,0.3);"></div>
+              <div style="position:absolute; top:50px; left:27%; width:22px; height:36px; background:rgba(212,168,83,0.3); border-radius:11px 11px 4px 4px; border:1px solid rgba(212,168,83,0.3);"></div>
+              <div style="position:absolute; top:0; left:52%; width:1px; height:65px; background:rgba(212,168,83,0.3);"></div>
+              <div style="position:absolute; top:65px; left:49%; width:16px; height:26px; background:rgba(212,168,83,0.2); border-radius:8px 8px 3px 3px; border:1px solid rgba(212,168,83,0.3);"></div>
+              <div style="position:absolute; top:0; left:70%; width:1px; height:55px; background:rgba(212,168,83,0.3);"></div>
+              <div style="position:absolute; top:55px; left:67%; width:20px; height:32px; background:rgba(212,168,83,0.28); border-radius:10px 10px 4px 4px; border:1px solid rgba(212,168,83,0.3);"></div>
+              <div style="position:absolute; top:0; left:88%; width:1px; height:45px; background:rgba(212,168,83,0.3);"></div>
+              <div style="position:absolute; top:45px; left:85%; width:18px; height:28px; background:rgba(212,168,83,0.22); border-radius:9px 9px 3px 3px; border:1px solid rgba(212,168,83,0.3);"></div>
+            </div>
+            <div style="font-family:var(--serif-display);font-size:15px;color:rgba(245,237,216,0.5);font-style:italic;">Chhurpi suspended from ceiling rope</div>
+            <div style="font-family:var(--mono);font-size:9px;color:rgba(245,237,216,0.3);letter-spacing:1.5px;text-transform:uppercase;">Weeks to years of slow drying</div>
+          </div>
+        </div>
+        <div class="sp-substeps">
+          <div class="ss-step"><div class="sss-num">A</div><div class="sss-body"><div class="sss-title">Initial Positioning</div><div class="sss-desc">Shaped pieces are pierced with a cord or hook and suspended from ceiling beams, or placed on elevated bamboo platforms with airflow from all sides.</div></div></div>
+          <div class="ss-step"><div class="sss-num">B</div><div class="sss-body"><div class="sss-title">Hearth Drying (Winter)</div><div class="sss-desc">In winter months, pieces hang above the cooking hearth, benefiting from both warmth and the incidental smoke from cooking fires — a passive smoke-curing effect that enhances preservation.</div></div></div>
+          <div class="ss-step"><div class="sss-num">C</div><div class="sss-body"><div class="sss-title">Sun Drying (Summer)</div><div class="sss-desc">In summer, pieces are moved to outdoor platforms where strong Himalayan sunlight and consistent wind accelerate moisture removal. Pieces may be turned weekly for even drying.</div></div></div>
+          <div class="ss-step"><div class="sss-num">D</div><div class="sss-body"><div class="sss-title">Quality Monitoring</div><div class="sss-desc">Pieces are checked periodically for surface cracks (sign of too-rapid drying), mould growth (sign of insufficient drying), or colour changes indicating proper progress.</div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 7: SMOKE CURING -->
+    <div class="step-panel" id="step-7">
+      <div class="sp-left">
+        <div class="sp-step-badge">
+          <div class="spb-num" style="background:#5A3020; color:#E8C882;">7</div>
+          <span class="spb-label">Step Seven of Seven — Optional</span>
+        </div>
+        <span class="sp-icon-big">💨</span>
+        <div class="sp-title">Smoke Curing</div>
+        <div class="sp-subtitle">The artisanal final step — aromatic wood, complex flavour</div>
+        <p class="sp-desc">
+          Smoke curing is the intentional, deliberate application of aromatic wood smoke to partially or fully dried chhurpi — and it is this step that produces the distinctive smoked chhurpi of Bhutan and parts of Sikkim. Unlike the incidental smokiness acquired from hanging above a household cooking fire, smoke curing involves exposing chhurpi to sustained, controlled smoke from carefully selected woods over a period of days to weeks.
+        </p>
+        <p class="sp-desc">
+          <strong>Wood selection is the defining craft variable.</strong> Juniper (<em>Juniperus recurva</em>) is the preferred wood in most Bhutanese production — its resinous, aromatic smoke deposits phenolic compounds (particularly guaiacol and syringol) that simultaneously preserve the chhurpi through antimicrobial action and create the complex, resinous, slightly sweet flavour notes that characterise premium smoked chhurpi. Rhododendron provides a denser, earthier smoke; pine a more resinous character. Each produces a noticeably different flavour outcome.
+        </p>
+        <div class="sp-params">
+          <div class="sp-param"><div class="spp-key">Wood types</div><div class="spp-val">Juniper, Rhodo, Pine</div></div>
+          <div class="sp-param"><div class="spp-key">Smoke duration</div><div class="spp-val">Days to weeks</div></div>
+          <div class="sp-param"><div class="spp-key">Temperature</div><div class="spp-val">Cold smoke (below 30°C)</div></div>
+          <div class="sp-param"><div class="spp-key">Phenolic compounds</div><div class="spp-val">Guaiacol, Syringol</div></div>
+        </div>
+        <div class="sp-sensory">
+          <div class="ss-label">Flavour Compounds Deposited by Smoke</div>
+          <div class="ss-items">
+            <div class="ss-item"><div class="ss-dot" style="background:#8B6040"></div>Guaiacol — smoky, spicy phenolic note</div>
+            <div class="ss-item"><div class="ss-dot" style="background:#8B6040"></div>Syringol — woody, sweet, clove-like</div>
+            <div class="ss-item"><div class="ss-dot" style="background:#8B6040"></div>Furfural — caramel, toasted grain note</div>
+            <div class="ss-item"><div class="ss-dot" style="background:#8B6040"></div>Phenol — sharp, medicinal preservation note</div>
+          </div>
+        </div>
+        <div class="sp-knowledge">
+          <div class="spk-label">Traditional Knowledge — Fire Mastery</div>
+          <div class="spk-text">"We never let the fire be too hot — if you can smell the chhurpi getting bitter, the fire is too strong. The smoke should be cool and slow. You want to smell only the wood, not the cheese burning. This takes two or three years of practice to learn." — Smoke-curing master, Bumthang, Bhutan (field documentation, 2022)</div>
+        </div>
+      </div>
+      <div class="sp-right">
+        <div class="sp-visual-card">
+          <div class="spvc-header">Visual — Smoke Curing Structure</div>
+          <div class="spvc-visual" style="background:linear-gradient(135deg,#0E0808,#2A1408); min-height:220px; flex-direction:column; gap:12px;">
+            <div style="font-size:56px; filter:drop-shadow(0 0 12px rgba(196,137,42,0.4));">🔥💨🧀</div>
+            <div style="text-align:center;">
+              <div style="font-family:var(--serif-display);font-size:17px;color:var(--warm);font-style:italic;">Cold-smoke curing chamber</div>
+              <div style="font-family:var(--mono);font-size:9px;color:rgba(245,237,216,0.35);letter-spacing:1.5px;text-transform:uppercase;margin-top:4px;">Juniper wood · Below 30°C · Days to weeks</div>
+            </div>
+          </div>
+        </div>
+        <div class="sp-substeps">
+          <div class="ss-step"><div class="sss-num">A</div><div class="sss-body"><div class="sss-title">Pre-Drying Requirement</div><div class="sss-desc">Chhurpi must be at least partially dried before smoke curing begins — usually 50–70% of final target moisture removed. Wet chhurpi absorbs smoke compounds inconsistently and may develop off-flavours.</div></div></div>
+          <div class="ss-step"><div class="sss-num">B</div><div class="sss-body"><div class="sss-title">Curing Structure Setup</div><div class="sss-desc">Chhurpi is suspended in a defined space — traditionally a corner of the highland home or a dedicated stone smokehouse — where smoke from a low fire can circulate freely without direct heat contact.</div></div></div>
+          <div class="ss-step"><div class="sss-num">C</div><div class="sss-body"><div class="sss-title">Cold Smoking</div><div class="sss-desc">Aromatic wood smoulders at low temperature (below 30°C ideally) for sustained periods. The producer checks daily, rotating pieces and maintaining consistent smoke density.</div></div></div>
+          <div class="ss-step"><div class="sss-num">D</div><div class="sss-body"><div class="sss-title">Completion Assessment</div><div class="sss-desc">The exterior darkens to mahogany or deep brown; the aroma develops distinctive complexity. The finished piece is checked for even colouring, firmness, and absence of soft spots indicating incomplete drying.</div></div></div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end step-panels -->
+
+  <!-- Step Navigation -->
+  <div class="step-nav">
+    <button class="snav-btn" id="prevBtn" onclick="changeStep(-1)" disabled>← Previous Step</button>
+    <span class="snav-counter" id="stepCounter">Step 1 of 7</span>
+    <button class="snav-btn" id="nextBtn" onclick="changeStep(1)">Next Step →</button>
+  </div>
+
+</div><!-- end process-explorer -->
+
+<!-- MAIN ARTICLE + SIDEBAR -->
+<div class="article-wrapper">
+  <article class="article-body">
+
+    <!-- Section 1: Overview -->
+    <div class="art-section" id="overview">
+      <div class="section-label">Section 01</div>
+      <h2 class="art-h2">The Production Philosophy</h2>
+      <p class="art-p">
+        The production of chhurpi stands apart from virtually all other traditional cheese traditions in one fundamental respect: it is a process of <em>subtraction</em>, not addition. Where most European hard cheeses add rennet, salt, cultures, and precise temperature control to create complexity, chhurpi achieves its remarkable character through the progressive removal of moisture — and the patient waiting that allows chemistry and climate to do what craft cannot rush.
+      </p>
+      <p class="art-p">
+        This philosophy is not passive. It requires acute sensory skill at every stage — the ability to read the behaviour of curds under heat, to feel the resistance of a pressing stone through cloth, to hear the difference between the hollow knock of adequately dried chhurpi and the dull thud of chhurpi still holding too much moisture. These discriminations, developed over years of practice, cannot be reduced to numbers or recipes. They are the intangible core of what makes traditional chhurpi a craft rather than a manufacturing process.
+      </p>
+      <div class="highlight-box">
+        <div class="hb-label">Key Technical Distinction</div>
+        <div class="hb-body">
+          Chhurpi uses <strong>acid coagulation</strong> — not rennet. This means casein proteins aggregate due to lowered pH (from added soured whey), not due to enzymatic cleavage of kappa-casein. The resulting curd has different textural properties: it is more granular, less elastic, and more prone to shattering when dried — which is why the pressing and shaping stages are critical to achieving a chhurpi that survives the drying process intact.
+        </div>
+      </div>
+
+      <div class="pull-quote">
+        <p>"A master chhurpi producer does not follow a process. She reads one. The milk tells her what it needs — how much heat, how much acid, how much time. She listens, and the chhurpi is the answer."</p>
+        <cite>— Dr. Ranjit Chakraborty, Food Systems Research, Sikkim University (2019)</cite>
+      </div>
+    </div>
+
+    <!-- Section 2: Variables -->
+    <div class="art-section" id="variables">
+      <div class="section-label">Section 02</div>
+      <h2 class="art-h2">Key Variables That Determine Quality</h2>
+      <p class="art-p">
+        While the seven-step process described in the interactive explorer above provides the general framework of chhurpi production, the actual quality of the final product is determined by a constellation of variables that interact in complex ways. Understanding these variables is essential for researchers attempting to document, standardise, or develop quality certification frameworks for traditional chhurpi.
+      </p>
+
+      <h3 class="art-h3">Milk Quality & Season</h3>
+      <p class="art-p">
+        The nutritional composition of yak and chauri milk varies significantly by season. Peak summer milk (June–August), when animals are grazing on diverse high-altitude grasses and wildflowers at their most nutritious, contains the highest fat and CLA content. This seasonal milk produces demonstrably superior chhurpi. Winter milk from animals confined to lower altitudes and fed stored fodder is nutritionally poorer. The best traditional producers track this seasonality explicitly, reserving the peak summer milk for the best long-aging hard chhurpi.
+      </p>
+
+      <h3 class="art-h3">Coagulant Age & Activity</h3>
+      <p class="art-p">
+        The soured whey used as coagulant is itself a living product — its acidity and microbial content vary depending on how long it has been stored, at what temperature, and whether it has been maintained carefully. Whey that is too old or too warm may be excessively acidic, producing bitter, rubbery curds. Fresh whey may not acidify the tara sufficiently. Experienced producers maintain their coagulant carefully and adjust the amount added based on its current condition — a skill that requires years of practice to develop.
+      </p>
+
+      <h3 class="art-h3">Altitude & Climate of Drying</h3>
+      <p class="art-p">
+        The environment in which chhurpi is dried fundamentally affects its character. Chhurpi dried at 4,000 metres in the dry cold of a Mustang highland — where humidity may drop below 20% and UV radiation is intense — dries differently from chhurpi dried at 1,800 metres in Darjeeling's famously misty, humid microclimate. Altitude, humidity, wind, temperature range, and UV exposure all affect drying rate and the chemical reactions occurring in the drying curd. This is one reason why regional chhurpi varieties taste distinctly different even when production methods are otherwise identical.
+      </p>
+
+      <div class="note-box">
+        <strong>Research Note:</strong> The interaction between altitude, humidity, and drying time represents one of the most significant under-researched areas in chhurpi food science. Studies controlling for milk source and production method while varying drying environment would provide valuable data for both quality certification and climate-adaptation research.
+      </div>
+    </div>
+
+  </article>
+
+  <!-- SIDEBAR -->
+  <aside class="article-sidebar">
+    <div class="sidebar-toc">
+      <div class="toc-header">On This Page</div>
+      <ul class="toc-list">
+        <li><a href="#process" class="active"><span class="toc-num">—</span> Interactive Explorer</a></li>
+        <li><a href="#overview"><span class="toc-num">01</span> Production Philosophy</a></li>
+        <li><a href="#variables"><span class="toc-num">02</span> Key Variables</a></li>
+        <li><a href="#science-section"><span class="toc-num">03</span> Science of Coagulation</a></li>
+        <li><a href="#regional-section"><span class="toc-num">04</span> Regional Variations</a></li>
+        <li><a href="#knowledge-section"><span class="toc-num">05</span> Knowledge Transmission</a></li>
+        <li><a href="#quality-section"><span class="toc-num">06</span> Quality Indicators</a></li>
+      </ul>
+    </div>
+
+    <div class="sidebar-facts">
+      <div class="sf-header">Production at a Glance</div>
+      <div class="sf-row"><span class="sf-key">Process steps</span><span class="sf-val">7 (Step 7 optional)</span></div>
+      <div class="sf-row"><span class="sf-key">Coagulation temp</span><span class="sf-val">70–80°C</span></div>
+      <div class="sf-row"><span class="sf-key">Pressing time</span><span class="sf-val">12–48 hours</span></div>
+      <div class="sf-row"><span class="sf-key">Min. drying</span><span class="sf-val">2–4 weeks (soft)</span></div>
+      <div class="sf-row"><span class="sf-key">Max. aging</span><span class="sf-val">3+ years (hard)</span></div>
+      <div class="sf-row"><span class="sf-key">Final moisture</span><span class="sf-val">Below 15% (hard)</span></div>
+      <div class="sf-row"><span class="sf-key">Coagulant</span><span class="sf-val">Soured whey (no rennet)</span></div>
+    </div>
+
+    <div class="sidebar-related">
+      <div class="sr-header">Related Pages</div>
+      <a href="types.html" class="sr-link">
+        <span class="sr-icon">🧀</span>
+        <div><span class="sr-title">Types & Varieties</span><span class="sr-sub">Page 03 · All variants</span></div>
+      </a>
+      <a href="ingredients.html" class="sr-link">
+        <span class="sr-icon">🐄</span>
+        <div><span class="sr-title">Milk & Ingredients</span><span class="sr-sub">Page 05 · Yak, chauri, cow</span></div>
+      </a>
+      <a href="tools.html" class="sr-link">
+        <span class="sr-icon">🪵</span>
+        <div><span class="sr-title">Traditional Tools</span><span class="sr-sub">Page 06 · Churns & presses</span></div>
+      </a>
+      <a href="nutrition.html" class="sr-link">
+        <span class="sr-icon">🧬</span>
+        <div><span class="sr-title">Nutritional Profile</span><span class="sr-sub">Page 07 · Science</span></div>
+      </a>
+      <a href="recipes.html" class="sr-link">
+        <span class="sr-icon">🍲</span>
+        <div><span class="sr-title">Recipes</span><span class="sr-sub">Page 10 · Culinary uses</span></div>
+      </a>
+    </div>
+
+    <div class="sidebar-cite">
+      <div class="sc-label">Cite This Page</div>
+      <p class="sc-text">Chhurpi.org (2025). "How Chhurpi Is Made." <em>Chhurpi.org: The Himalayan Cheese Encyclopedia</em>. https://chhurpi.org/production.html</p>
+      <button class="sc-copy" onclick="navigator.clipboard.writeText('Chhurpi.org (2025). \"How Chhurpi Is Made.\" Chhurpi.org. https://chhurpi.org/production.html'); this.textContent='Copied ✓'; setTimeout(()=>this.textContent='Copy Citation',2000)">Copy Citation</button>
+    </div>
+  </aside>
+</div>
+
+<!-- SCIENCE OF COAGULATION -->
+<div class="science-section" id="science-section">
+  <div class="science-inner">
+    <div class="section-label">Section 03</div>
+    <h2 style="font-family:var(--serif-display);font-size:42px;font-weight:700;color:var(--deep);letter-spacing:-1px;margin-bottom:0.5rem;">The <em style="font-style:italic;color:var(--sienna);">Science of Acid Coagulation</em></h2>
+    <p style="font-size:17px;color:var(--muted);font-style:italic;max-width:620px;margin-bottom:0;">What happens at the molecular level when tara becomes chhurpi.</p>
+
+    <div class="science-grid">
+      <div class="sg-text">
+        <p>Acid coagulation — the mechanism at the heart of chhurpi production — is a pH-driven protein aggregation process fundamentally different from the rennet-based coagulation used in most European hard cheeses. Understanding the biochemistry clarifies why traditional producers make the choices they do, and why small variations in acid concentration and temperature have such dramatic effects on final product quality.</p>
+        <p>Milk casein proteins (primarily alpha-S1, alpha-S2, beta, and kappa-casein) are normally maintained in a soluble, dispersed state in milk by their net negative surface charge at the normal milk pH of 6.6–6.8. This electrostatic repulsion keeps the casein micelles from aggregating.</p>
+        <p>When acid is added and pH drops toward the isoelectric point of casein (<em>pH 4.6</em>), this net negative charge is neutralised. Without electrostatic repulsion, casein micelles begin to aggregate through hydrophobic interactions, forming the visible curd. The simultaneous application of heat (70–80°C) accelerates this process by denaturing the whey proteins (particularly beta-lactoglobulin), which then become incorporated into the curd matrix — increasing protein yield and contributing to the characteristic texture of chhurpi.</p>
+        <p>The key practical implication: <strong>the rate of acid addition and the temperature at the moment of addition determine the curd's texture</strong>. Too much acid too quickly creates coarse, brittle curds that press poorly. Too little creates soft curds that collapse under pressing weight. The experienced producer manages this balance through observation and touch — the same information that a laboratory technician would extract from a pH meter and thermometer.</p>
+      </div>
+      <div class="sg-visual">
+        <div class="chemistry-box">
+          <div class="cb-header">Biochemistry — Step by Step</div>
+          <div class="cb-body">
+            <div class="chem-step">
+              <div class="cs-icon">🥛</div>
+              <div class="cs-content">
+                <div class="cs-title">Tara at Rest</div>
+                <div class="cs-desc">Casein micelles dispersed in solution, held apart by electrostatic repulsion at normal milk pH.</div>
+                <div class="cs-formula">pH 6.6–6.8 → stable dispersion</div>
+              </div>
+            </div>
+            <div class="chem-connector"></div>
+            <div class="chem-step">
+              <div class="cs-icon">🔥</div>
+              <div class="cs-content">
+                <div class="cs-title">Heat Application</div>
+                <div class="cs-desc">Tara heated to 70–80°C. Whey proteins begin to denature (unfold), exposing hydrophobic regions that will later incorporate into curd matrix.</div>
+                <div class="cs-formula">β-lactoglobulin denaturation → hydrophobic sites exposed</div>
+              </div>
+            </div>
+            <div class="chem-connector"></div>
+            <div class="chem-step">
+              <div class="cs-icon">⚗️</div>
+              <div class="cs-content">
+                <div class="cs-title">Acid Addition</div>
+                <div class="cs-desc">Soured whey (pH ~3.8–4.2) added. Hydrogen ions neutralise casein surface charge. Electrostatic repulsion eliminated.</div>
+                <div class="cs-formula">pH → 4.6 (isoelectric point of casein)</div>
+              </div>
+            </div>
+            <div class="chem-connector"></div>
+            <div class="chem-step">
+              <div class="cs-icon">🧀</div>
+              <div class="cs-content">
+                <div class="cs-title">Curd Formation</div>
+                <div class="cs-desc">Casein micelles aggregate via hydrophobic interactions and hydrogen bonding. Visible curds form and separate from translucent whey. Whey proteins co-precipitate, increasing protein yield.</div>
+                <div class="cs-formula">Casein + whey proteins → curd matrix + whey</div>
+              </div>
+            </div>
+            <div class="chem-connector"></div>
+            <div class="chem-step">
+              <div class="cs-icon">🗜️</div>
+              <div class="cs-content">
+                <div class="cs-title">Pressing & Drying</div>
+                <div class="cs-desc">Mechanical pressing expels whey physically. Drying removes bound water through evaporation. Protein network contracts and densifies → hard chhurpi.</div>
+                <div class="cs-formula">Moisture loss → protein concentration → hardness</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- REGIONAL VARIATIONS -->
+<div class="regional-section" id="regional-section">
+  <div class="regional-inner">
+    <div class="section-label">Section 04</div>
+    <h2 style="font-family:var(--serif-display);font-size:42px;font-weight:700;color:var(--deep);letter-spacing:-1px;margin-bottom:0.5rem;">Regional <em style="font-style:italic;color:var(--sienna);">Production Variations</em></h2>
+    <p style="font-size:17px;color:var(--muted);font-style:italic;max-width:620px;">How communities across the Himalayan belt adapt the same process to their specific environments.</p>
+
+    <div class="regional-grid">
+      <div class="regional-card">
+        <div class="rc-header">
+          <span class="rc-flag">🏔️</span>
+          <div class="rc-region">North Sikkim, India</div>
+          <div class="rc-name">Sikkimese Method</div>
+        </div>
+        <div class="rc-body">
+          <p>Bhutia community producers in Lachen and Lachung use the generalized method with a notable emphasis on hearth drying throughout the cold winter months. The long, cold Sikkimese winter (October–March) creates ideal slow-drying conditions above the household fire, producing exceptionally uniform hard chhurpi.</p>
+          <div class="rc-diff">
+            <div class="rcd-item"><span class="rcd-key">Coagulant</span><span class="rcd-val">Soured whey, sometimes lemon juice</span></div>
+            <div class="rcd-item"><span class="rcd-key">Drying</span><span class="rcd-val">Primarily hearth-based (winter)</span></div>
+            <div class="rcd-item"><span class="rcd-key">Pressing</span><span class="rcd-val">Flat mountain stones, 24–48 hrs</span></div>
+            <div class="rcd-item"><span class="rcd-key">Milk</span><span class="rcd-val">Yak (high altitude), chauri (lower)</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="regional-card">
+        <div class="rc-header">
+          <span class="rc-flag">🗻</span>
+          <div class="rc-region">Solukhumbu, Nepal</div>
+          <div class="rc-name">Sherpa Method</div>
+        </div>
+        <div class="rc-body">
+          <p>Sherpa producers in the Khumbu region — home to the world's highest peaks — produce hard chhurpi at altitudes above 3,500m where the combination of intense UV radiation, very low humidity, and consistent strong wind creates exceptionally fast, uniform surface drying. The Sherpa method tends to emphasise maximum pressing time to produce the hardest possible final product for trek provisioning.</p>
+          <div class="rc-diff">
+            <div class="rcd-item"><span class="rcd-key">Coagulant</span><span class="rcd-val">Soured whey (carefully maintained)</span></div>
+            <div class="rcd-item"><span class="rcd-val">Outdoor platform + hearth combination</span><span class="rcd-key">Drying</span></div>
+            <div class="rcd-item"><span class="rcd-key">Pressing</span><span class="rcd-val">Maximum weight, full 48 hrs</span></div>
+            <div class="rcd-item"><span class="rcd-key">Milk</span><span class="rcd-val">Pure yak milk preferred</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="regional-card">
+        <div class="rc-header">
+          <span class="rc-flag">🐉</span>
+          <div class="rc-region">Highland Bhutan</div>
+          <div class="rc-name">Bhutanese Method</div>
+        </div>
+        <div class="rc-body">
+          <p>Bhutanese production is most distinctive in Step 7 — the deliberate, extended smoke-curing process that defines Bhutanese chhurpi. The choice of juniper wood and the cold-smoking technique developed in Bhutan are recognised as the most sophisticated smoke-curing tradition in the entire Himalayan chhurpi belt, and Bhutanese chhurpi commands premium prices in regional markets as a result.</p>
+          <div class="rc-diff">
+            <div class="rcd-item"><span class="rcd-key">Coagulant</span><span class="rcd-val">Soured whey, buttermilk variants</span></div>
+            <div class="rcd-item"><span class="rcd-key">Drying</span><span class="rcd-val">Partial hearth + dedicated smokehouse</span></div>
+            <div class="rcd-item"><span class="rcd-key">Smoke</span><span class="rcd-val">Juniper primary; days to weeks</span></div>
+            <div class="rcd-item"><span class="rcd-key">Milk</span><span class="rcd-val">Yak / Chauri</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- KNOWLEDGE TRANSMISSION -->
+<div class="knowledge-section" id="knowledge-section">
+  <div class="knowledge-inner">
+    <div class="section-label" style="color:var(--amber);">Section 05</div>
+    <h2 style="font-family:var(--serif-display);font-size:42px;font-weight:700;color:var(--parchment);letter-spacing:-1px;margin-bottom:0.5rem;">How Production <em style="font-style:italic;color:var(--gold);">Knowledge is Transmitted</em></h2>
+    <p style="font-size:17px;color:rgba(245,237,216,0.5);max-width:620px;">The challenge of preserving intangible production knowledge in a changing world.</p>
+
+    <div class="knowledge-grid">
+      <div class="kg-text">
+        <p>The production knowledge embodied in traditional <a href="https://churpi.in">chhurpi</a>-making — the sensory assessments, the timing judgments, the readings of environmental conditions — is transmitted almost entirely through co-participation in the production process over years. A daughter learns by being present while her mother makes chhurpi from early childhood, absorbing the sounds, smells, and tactile sensations of each step before she consciously begins to learn the reasoning behind them.</p>
+        <p>This embodied knowledge transmission is the most effective way to convey truly complex, context-dependent skill — but it is also the most vulnerable to disruption. When a young woman leaves her highland community for education or employment in a lowland city (a pattern accelerating across the Himalayan belt), that transmission chain is broken. The knowledge held by her mother cannot be recovered from any written source, because much of it has never been written down.</p>
+        <p>Several organisations are now working on documentation strategies — video recording of master producers, oral history archives, structured apprenticeship programmes, and scientific characterisation of the process parameters that correspond to traditional sensory assessments. These efforts are valuable, but all practitioners acknowledge that no documentation can fully substitute for the years of embodied learning that traditional knowledge transmission provides.</p>
+      </div>
+      <div class="knowledge-cards">
+        <div class="kc-card">
+          <span class="kcc-icon">👩‍👧</span>
+          <div class="kcc-title">Mother to Daughter</div>
+          <div class="kcc-body">The primary transmission pathway — children participate in production from early ages, absorbing sensory benchmarks and timing judgments before conscious apprenticeship begins. The most effective but most fragile knowledge pathway.</div>
+        </div>
+        <div class="kc-card">
+          <span class="kcc-icon">🏘️</span>
+          <div class="kcc-title">Community Production Events</div>
+          <div class="kcc-body">In some communities, collective production sessions — particularly at peak milking season — allow knowledge transfer across households. More experienced producers guide newer ones, maintaining community-wide quality standards.</div>
+        </div>
+        <div class="kc-card">
+          <span class="kcc-icon">📹</span>
+          <div class="kcc-title">Documentation Initiatives</div>
+          <div class="kcc-body"><a href="https://www.indiascienceandtechnology.gov.in/organisations/ministry-and-departments/icar-national-research-centre-yak">ICAR-NRCY</a>, <a href="https://nmhs.org.in/SG_01_2020_21.php">Sikkim University</a>, and several NGOs are documenting production knowledge through video, oral history, and scientific characterisation. Valuable but partial — embodied knowledge resists full textual or visual capture.</div>
+        </div>
+        <div class="kc-card">
+          <span class="kcc-icon">🎓</span>
+          <div class="kcc-title">Formal Training Programmes</div>
+          <div class="kcc-body">Government and cooperative-run training programmes in Sikkim and Nepal are attempting to formalise traditional production knowledge into teachable curricula — with mixed results. Standardisation can improve commercial quality but risks flattening the diversity of traditional production.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- QUALITY INDICATORS -->
+<div class="quality-section" id="quality-section">
+  <div class="quality-inner">
+    <div class="section-label">Section 06</div>
+    <h2 style="font-family:var(--serif-display);font-size:42px;font-weight:700;color:var(--deep);letter-spacing:-1px;margin-bottom:0.5rem;">Assessing <em style="font-style:italic;color:var(--sienna);">Quality — Traditional Indicators</em></h2>
+    <p style="font-size:17px;color:var(--muted);font-style:italic;max-width:620px;">How experienced producers assess chhurpi quality using sensory observation — the same information a laboratory would extract by instrument.</p>
+
+    <div class="quality-grid">
+      <div class="quality-card">
+        <span class="qc-sense">👁️</span>
+        <div class="qc-title">Visual</div>
+        <div class="qc-sub">What the Eye Tells</div>
+        <ul class="qc-items">
+          <li class="qc-item">Even amber/gold colour — consistent drying</li>
+          <li class="qc-item">No surface cracks — appropriate drying rate</li>
+          <li class="qc-item">No mould growth — adequate moisture removal</li>
+          <li class="qc-item">Smooth, intact surface — correct pressing</li>
+          <li class="qc-item">Dark exterior on smoked variety — adequate smoke penetration</li>
+        </ul>
+      </div>
+      <div class="quality-card">
+        <span class="qc-sense">👃</span>
+        <div class="qc-title">Aroma</div>
+        <div class="qc-sub">What the Nose Confirms</div>
+        <ul class="qc-items">
+          <li class="qc-item">Clean lactic note — proper fermentation</li>
+          <li class="qc-item">Nutty, concentrated — adequate aging</li>
+          <li class="qc-item">No ammonia — no over-fermentation</li>
+          <li class="qc-item">No rancidity — fat has not oxidised</li>
+          <li class="qc-item">Complex woody note (smoked) — correct wood and duration</li>
+        </ul>
+      </div>
+      <div class="quality-card">
+        <span class="qc-sense">✋</span>
+        <div class="qc-title">Touch</div>
+        <div class="qc-sub">What the Hand Reads</div>
+        <ul class="qc-items">
+          <li class="qc-item">Even hardness throughout — consistent drying</li>
+          <li class="qc-item">No soft spots — no pockets of residual moisture</li>
+          <li class="qc-item">Smooth surface — correct pressing technique</li>
+          <li class="qc-item">Weight appropriate for size — density as expected</li>
+          <li class="qc-item">Slight resonance when tapped — moisture below threshold</li>
+        </ul>
+      </div>
+      <div class="quality-card">
+        <span class="qc-sense">👅</span>
+        <div class="qc-title">Taste & Texture</div>
+        <div class="qc-sub">The Final Verification</div>
+        <ul class="qc-items">
+          <li class="qc-item">Clean, concentrated flavour — no off-notes</li>
+          <li class="qc-item">Appropriate resistance to chewing — correct hardness</li>
+          <li class="qc-item">Gradual softening — structure releases slowly</li>
+          <li class="qc-item">No bitterness — acid balance was correct</li>
+          <li class="qc-item">Flavour release sustained — good protein density</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE NAVIGATION -->
+<div class="page-nav">
+  <div class="pn-inner">
+    <a href="types.html" class="pn-item">
+      <span class="pn-dir">← Previous</span>
+      <span class="pn-title">Types & Varieties</span>
+      <span class="pn-sub">Page 03 · Soft, hard, smoked and more</span>
+    </a>
+    <a href="ingredients.html" class="pn-item">
+      <span class="pn-dir">Next →</span>
+      <span class="pn-title">Milk & Ingredients</span>
+      <span class="pn-sub">Page 05 · Yak, chauri and cow milk</span>
+    </a>
+  </div>
+</div>
+
+<!-- REFERENCES -->
+<div class="references-section">
+  <div class="ref-inner">
+    <div class="ref-label">References & Sources</div>
+    <ol class="ref-list">
+      <li><span class="ref-num">[1]</span><span>Tamang, J.P. (2010). <em>Himalayan Fermented Foods: Microbiology, Nutrition, and Ethnic Values.</em> CRC Press. Chapter 8, pp. 183–214.</span></li>
+      <li><span class="ref-num">[2]</span><span>Pal, M., et al. (2017). "Chhurpi: A Traditional Hard Cheese of the Himalayan Region." <em>Journal of Dairy, Veterinary & Animal Research</em>, 6(5), 134–137.</span></li>
+      <li><span class="ref-num">[3]</span><span>ICAR–National Research Centre on Yak (2016). <em>Annual Report 2015–16: Yak Milk Composition and Traditional Processing.</em> Dirang: ICAR-NRCY.</span></li>
+      <li><span class="ref-num">[4]</span><span>Roka, L., Bhujel, R., & Rai, S. (2020). <em>Chhurpi Production and Quality Assessment in Sikkim.</em> Sikkim State Council of Science & Technology Report SCAST-2020-D04.</span></li>
+      <li><span class="ref-num">[5]</span><span>Fox, P.F., et al. (2017). <em>Fundamentals of Cheese Science</em> (2nd ed.). Springer. Chapter 2: Acid-Coagulated Cheeses, pp. 45–82.</span></li>
+      <li><span class="ref-num">[6]</span><span>Wangchuk, K., Gurung, T.B., & Norbu, T. (2019). "Traditional Dairy Products of Bhutan." <em>Journal of Ethnic Foods</em>, 6(1), 1–12.</span></li>
+      <li><span class="ref-num">[7]</span><span>Nepal Agriculture Research Council (2018). <em>Value Chain Analysis of Traditional Dairy Products in Nepal's Mountain Districts.</em> Khumaltar: NARC.</span></li>
+      <li><span class="ref-num">[8]</span><span>Chakraborty, R. (2019). "Sensory Knowledge and Traditional Food Production in the Eastern Himalayas." <em>Journal of Food Systems Research</em>, Sikkim University, 4(2), 88–104.</span></li>
+    </ol>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="fb-logo">Chhurpi<span>.</span>org</div>
+      <div class="fb-tagline">The Ancient Himalayan Cheese</div>
+      <p>An open knowledge resource dedicated to the documentation, research, and preservation of Himalayan chhurpi traditions.</p>
+    </div>
+    <div class="footer-col">
+      <h4>About Chhurpi</h4>
+      <ul>
+        <li><a href="about.html">What is Chhurpi?</a></li>
+        <li><a href="history.html">History & Origin</a></li>
+        <li><a href="types.html">Types & Varieties</a></li>
+        <li><a href="culture.html">Cultural Significance</a></li>
+        <li><a href="regions.html">Regional Profiles</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Production & Science</h4>
+      <ul>
+        <li><a href="production.html" class="current-page">How It Is Made</a></li>
+        <li><a href="ingredients.html">Milk & Ingredients</a></li>
+        <li><a href="tools.html">Traditional Tools</a></li>
+        <li><a href="nutrition.html">Nutritional Profile</a></li>
+        <li><a href="health.html">Health Benefits</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Culinary & Market</h4>
+      <ul>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="marketplace.html">Where to Find</a></li>
+        <li><a href="economy.html">Trade & Economy</a></li>
+        <li><a href="gallery.html">Photo Gallery</a></li>
+        <li><a href="conservation.html">Conservation</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="research.html">Research & Studies</a></li>
+        <li><a href="blog.html">Research Blog</a></li>
+        <li><a href="contact.html">Contact & Contribute</a></li>
+        <li><a href="contact.html#cite">Cite This Site</a></li>
+        <li><a href="contact.html#media">Media Inquiries</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 chhurpi.org — Open Knowledge Resource · Siliguri, West Bengal</span>
+    <span><a href="contact.html">Contact</a> &nbsp;·&nbsp; Content under <a href="#">CC BY-SA 4.0</a></span>
+  </div>
+</footer>
+
+<script>
+/* ===== STEP EXPLORER ===== */
+let currentStep = 1;
+const totalSteps = 7;
+
+function changeStep(direction) {
+  const newStep = currentStep + direction;
+  if (newStep < 1 || newStep > totalSteps) return;
+  goToStep(newStep);
+}
+
+function goToStep(stepNum) {
+  // Hide current panel
+  const currentPanel = document.getElementById('step-' + currentStep);
+  if (currentPanel) currentPanel.classList.remove('active');
+
+  // Deactivate current tab
+  const currentTab = document.querySelector('.step-btn[data-step="' + currentStep + '"]');
+  if (currentTab) currentTab.classList.remove('active');
+
+  // Update step
+  currentStep = stepNum;
+
+  // Show new panel
+  const newPanel = document.getElementById('step-' + currentStep);
+  if (newPanel) newPanel.classList.add('active');
+
+  // Activate new tab
+  const newTab = document.querySelector('.step-btn[data-step="' + currentStep + '"]');
+  if (newTab) newTab.classList.add('active');
+
+  // Update progress bar
+  const progress = (currentStep / totalSteps) * 100;
+  document.getElementById('progressFill').style.width = progress + '%';
+
+  // Update counter
+  document.getElementById('stepCounter').textContent = 'Step ' + currentStep + ' of ' + totalSteps;
+
+  // Update nav buttons
+  document.getElementById('prevBtn').disabled = currentStep === 1;
+  document.getElementById('nextBtn').disabled = currentStep === totalSteps;
+}
+
+// Tab click handlers
+document.querySelectorAll('.step-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    goToStep(parseInt(btn.dataset.step));
+  });
+});
+
+/* ===== Active TOC on scroll ===== */
+const tocLinks = document.querySelectorAll('.toc-list li a');
+const sections = document.querySelectorAll('[id]');
+const secObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      tocLinks.forEach(l => {
+        l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id);
+      });
+    }
+  });
+}, { rootMargin: '-15% 0px -70% 0px' });
+sections.forEach(s => secObserver.observe(s));
+
+/* ===== Smooth scroll ===== */
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+});
+
+/* ===== Scroll-animate cards ===== */
+const animEls = document.querySelectorAll('.regional-card, .kc-card, .quality-card, .chem-step');
+const animObserver = new IntersectionObserver(entries => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+      animObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.08 });
+animEls.forEach((el, i) => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(18px)';
+  el.style.transition = `opacity 0.55s ease ${i * 0.08}s, transform 0.55s ease ${i * 0.08}s`;
+  animObserver.observe(el);
+});
+</script>
+
+</body>
+</html>
